@@ -18,6 +18,10 @@ Provide a quick video proving:
 * Reference Network Diagram
 * All Team Members present on their GitHub repo portions referencing their features listed above
 
+## Network Diagram
+
+<img width="915" height="582" alt="image" src="https://github.com/user-attachments/assets/e2dce495-d7b3-4f92-9209-262bd368a16b" />
+
 ## Devices Used/Modified
 * [Firewall 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1)
 * [Domain Controller 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1)
