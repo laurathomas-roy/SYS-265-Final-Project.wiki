@@ -33,4 +33,9 @@
 * "Would you like to proceed?"
   * Yes
 
+***
+<img width="638" height="356" alt="image" src="https://github.com/user-attachments/assets/7f67fa1e-9d15-431e-bd3f-8ac59176ee38" />
+
+***
+
 
