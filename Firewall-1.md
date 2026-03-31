@@ -1,7 +1,7 @@
 |  | Username | Password |
 | --- | --- | --- |
 | default credentials | admin | pfsense |
-| Updated credentials | fw01 | Ch@mpl@1n!25 |
+| Updated credentials | admin | Ch@mpl@1n!25 |
 
 # Snapshot
 1. We will begin by taking an initial snap of the firewall VM in our Proxmox environment.
