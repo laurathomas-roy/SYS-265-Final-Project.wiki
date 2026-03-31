@@ -1,9 +1,9 @@
 # Group 403s Final Project!
 
-# Introduction: 
+# . ݁₊ ⊹ . ݁˖ . ݁Introduction . ݁₊ ⊹ .˖ . ݁
 > Welcome to the SYS-265 final project wiki! This project was made by group 403: Laura Thomas-Roy, Sophia Levasseur, and Owen Kelly.
 
-## Project Overview: 
+## . ݁₊ ⊹ . ݁˖ . Project Overview . ݁₊ ⊹ .˖ . ݁
 > The goal of this project is to create a medium-sized enterprise from the ground up for a client. The timespan of this project will last for about three weeks, meeting one milestone for the first two weeks and a final deliverable in week three to stay on track. 
 
 ***
@@ -11,7 +11,7 @@
 
 ***
 
-# Environment Setup: 
+# . ݁₊ ⊹ . ݁˖ . Environment Setup . ݁₊ ⊹ .˖ . ݁
 | Name: | Link to Wiki: | LAN/WAN IP ADDR: | Environment Role: |
 | --- | --- | --- | --- |
 | Domain Controller 1 | [Domain Controller 1 (dc01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1) | 172.1.16.12/24 | --- |
@@ -28,27 +28,16 @@
 | Workstation 1 | [Workstation 1 (wks01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1) | 172.16.1.101/24 | --- |
 | Workstation 2 | [Workstation 2 (wks02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2) | 172.16.1.102/24 | --- |
 
-# Table of Contents: 
+# . ݁₊ ⊹ . ݁˖ . ݁Table of Contents . ݁₊ ⊹ .˖ . ݁
 
-## Milestone 1: 
-* Provide a link to the group GitHub that contains the following: 
-  * Incorporation of...
-    * Wiki
-    * Issues
-    * Labels
-    * Milestones
-    * Boards
-  * Build Documentation for each system involved
-  * Build RVTM that is in progress for each system
-  * Build a network diagram with relevant details and design
-* Provide a quick video proving: 
-  * Routing works (system to system, system to internet)
-  * WKS1 and WKS2 are AD Domain-joined
-  * ADDS is redundant
-  * Reference Network Diagram
-  * All Team Members present on their GitHub repo portions referencing their features listed above
+## [[Milestone 1]]
+* Incorporation of Wiki, Issues, Labels, Milestones and Boards
+* Build Documentation for each system involved
+* Build RVTM that is in progress for each system
+* Build a network diagram with relevant details and design
+* Provide a quick video proving routing works (system to system, system to internet), WKS1 and WKS2 are AD Domain-joined, ADDS is redundant
 
-## Milestone 2: 
+## Milestone 2
 
-## Milestone 3: 
+## Milestone 3
 
