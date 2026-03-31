@@ -21,7 +21,7 @@ Go to Settings -> Advanced Network Settings -> Network and Internet -> Ethernet 
 
 <img width="316" height="127" alt="{32E9A0E6-E38D-4FCD-8517-A25D9D05D5F3}" src="https://github.com/user-attachments/assets/e3ada853-231a-42b6-8e02-bcdf8f00386b" />
 
-<img width="371" height="142" alt="{BE9C53C1-1CA5-4A95-9B80-B3CA246EC755}" src="https://github.com/user-attachments/assets/da2b824b-2120-475a-9f8e-38129c4937fa" />
+<img width="373" height="133" alt="{E4313F50-66C5-4A68-8425-C51222524AEC}" src="https://github.com/user-attachments/assets/07dbcb78-0d29-49b9-92fd-8096dccd7764" />
 
 
 
