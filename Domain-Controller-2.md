@@ -1,7 +1,5 @@
-Domain Controller 2 setup.
-
-User - Administrator
-Password - default Champlain password
+**User:** Administrator<br>
+**Password:** default Champlain password
 
 ***
 Use S-Config to set hostname and IP address
