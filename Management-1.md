@@ -1,6 +1,6 @@
-Management 1 setup
-
-Password - default Champlain password
+| User | Password |
+| --- | --- |
+| champuser | default champ pw |
 
 
 ***
