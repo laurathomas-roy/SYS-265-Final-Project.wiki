@@ -1,0 +1,20 @@
+Provide a link to the group GitHub that contains the following:
+
+* Incorporation of...
+  * Wiki
+  * Issues
+  * Labels
+  * Milestones
+  * Boards
+* Build Documentation for each system involved
+* Build RVTM that is in progress for each system
+* Build a network diagram with relevant details and design
+
+Provide a quick video proving:
+
+* Routing works (system to system, system to internet)
+* WKS1 and WKS2 are AD Domain-joined
+* ADDS is redundant
+* Reference Network Diagram
+* All Team Members present on their GitHub repo portions referencing their features listed above
+
