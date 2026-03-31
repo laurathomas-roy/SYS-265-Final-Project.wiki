@@ -3,9 +3,12 @@ Management 1 setup
 Password - default Champlain password
 
 
+***
+
+
 IP SETUP:
 
-Go to System Settings -> Advanced Network Settings -> Network and Internet -> Ethernet -> Properties -> Select IPv4 -> Properties -> Change IP, Subnet mask, and Default Gateway
+Go to Settings -> Advanced Network Settings -> Network and Internet -> Ethernet -> Properties -> Select IPv4 -> Properties -> Change IP, Subnet mask, and Default Gateway
 
 <img width="275" height="101" alt="{B2FFE949-0C60-4ED7-B9CF-80EFB678F5F1}" src="https://github.com/user-attachments/assets/f16f9d8d-0aa7-49ae-a5e2-e4069ae50de9" />
 
@@ -20,3 +23,17 @@ Go to System Settings -> Advanced Network Settings -> Network and Internet -> Et
 
 <img width="371" height="142" alt="{BE9C53C1-1CA5-4A95-9B80-B3CA246EC755}" src="https://github.com/user-attachments/assets/da2b824b-2120-475a-9f8e-38129c4937fa" />
 
+
+
+***
+
+
+Changing Host Name:
+
+Go to Settings -> System -> Scroll to About -> Rename This PC
+
+<img width="239" height="78" alt="{ECD6E473-4FE7-4C55-B37B-E90D8D9484AD}" src="https://github.com/user-attachments/assets/70da58ba-e147-4b35-a77e-9d2c60ccedf0" />
+
+<img width="312" height="260" alt="{6A72482A-389E-4E8D-B680-D712F215BDB6}" src="https://github.com/user-attachments/assets/89f417f2-7d09-4c1f-a83a-fbf45c431c06" />
+
+<img width="461" height="293" alt="{49F16308-0961-4F8E-9EB8-C3265D478644}" src="https://github.com/user-attachments/assets/e6709326-4ed3-44b3-bbb3-7db152dbccda" />
