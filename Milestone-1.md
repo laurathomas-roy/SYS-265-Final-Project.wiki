@@ -19,8 +19,13 @@ Provide a quick video proving:
 * All Team Members present on their GitHub repo portions referencing their features listed above
 
 ## Devices Used/Modified
-
-
+* [Firewall 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1)
+* [Domain Controller 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1)
+* [Domain Controller 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2)
+* [Workstation 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
+* [Workstation 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2)
+* [Management 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1)
+* [Management 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
 
 ## Implementation
 
