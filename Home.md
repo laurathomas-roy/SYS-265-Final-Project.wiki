@@ -37,7 +37,17 @@
 * Build a network diagram with relevant details and design
 * Provide a quick video proving routing works (system to system, system to internet), WKS1 and WKS2 are AD Domain-joined, ADDS is redundant
 
-## Milestone 2
+## [[Milestone 2]]
+* Ensure redundant Linux DHCP works
+* Configure Ansible Controller and nodes
+* Domain-join Util
+* Configure MGMT02
+* Update documentation
 
-## Milestone 3
-
+## [[Milestone 3]]
+* Deploy Docker service
+* Create DFS based profiles
+* Configure Ansible services
+* Configure Ansible users
+* Complete Group Policy
+* Complete Final Documentation
