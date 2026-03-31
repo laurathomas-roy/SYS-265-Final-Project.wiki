@@ -1,6 +1,6 @@
 | User | Password |
 | --- | --- |
-| joe.wizard-loc | Ch@mpl@1n!25 |
+| joe.eastman-loc | Ch@mpl@1n!25 |
 
 # Snapshot
 1. We will begin by taking an initial snap of the firewall VM in our Proxmox environment.
