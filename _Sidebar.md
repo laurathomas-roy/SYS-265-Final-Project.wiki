@@ -1,15 +1,15 @@
-### ✶⋆.˚ [[Home]]
+## ✶⋆.˚ [[Home]]
 
-### ⊹₊⟡⋆ [RVTM](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Requirements-Verification-Traceability-Matrix-(RVTM))
+## ⊹₊⟡⋆ [RVTM](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Requirements-Verification-Traceability-Matrix-(RVTM))
 
-### ✶⋆.˚ [Environment Setup](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki#environment-setup)
+## ✶⋆.˚ [Environment Setup](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki#environment-setup)
 
-### ⋆˚˖࿔ [Project](https://github.com/users/laurathomas-roy/projects/2)
+## ⋆˚˖࿔ [Project](https://github.com/users/laurathomas-roy/projects/2)
 
-### . ݁₊⊹ [[Troubleshooting]]
+## . ݁₊⊹ [[Troubleshooting]]
 
-### ⋆˙⟡* [[Milestone 1]]
+## ⋆˙⟡* [[Milestone 1]]
 
-### ✧°.˙ [[Milestone 2]]
+## ✧°.˙ [[Milestone 2]]
 
-### .˙✦˖ [[Milestone 3]]
+## .˙✦˖ [[Milestone 3]]
