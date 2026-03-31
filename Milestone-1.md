@@ -20,7 +20,7 @@ Provide a quick video proving:
 
 ## Network Diagram
 
-<img width="915" height="582" alt="image" src="https://github.com/user-attachments/assets/e2dce495-d7b3-4f92-9209-262bd368a16b" />
+<img width="912" height="586" alt="image" src="https://github.com/user-attachments/assets/6e93c0ab-6953-4fab-98df-695bac5776d7" />
 
 ## Devices Used/Modified
 * [Firewall 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1)
