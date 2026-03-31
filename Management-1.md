@@ -2,6 +2,9 @@ Management 1 setup
 
 Password - default Champlain password
 
+
+IP SETUP:
+
 Go to System Settings -> Advanced Network Settings -> Network and Internet -> Ethernet -> Properties -> Select IPv4 -> Properties -> Change IP, Subnet mask, and Default Gateway
 
 <img width="275" height="101" alt="{B2FFE949-0C60-4ED7-B9CF-80EFB678F5F1}" src="https://github.com/user-attachments/assets/f16f9d8d-0aa7-49ae-a5e2-e4069ae50de9" />
