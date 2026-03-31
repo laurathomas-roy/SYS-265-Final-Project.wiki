@@ -8,7 +8,7 @@
 3. Click Take Snapshot and name your initial snap.
 
 ***
-IMAGE
+<img width="640" height="305" alt="image" src="https://github.com/user-attachments/assets/ad3a0068-eae8-420e-a09b-88d751ca8d92" />
 
 ***
 
@@ -17,7 +17,7 @@ IMAGE
   * LAN --> SYS-265-02-LAN-GroupH2
 
 ***
-IMAGE
+<img width="625" height="238" alt="image" src="https://github.com/user-attachments/assets/78b4d476-0792-4e2c-add1-1637466a3cb9" />
 
 ***
 
