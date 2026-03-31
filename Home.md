@@ -21,7 +21,7 @@
 | Dynamic Host Configuration Protocol 1 | [Dynamic Host Configuration Protocol 1 (dhcp01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | --- |
 | Dynamic Host Configuration Protocol 2 | [Dynamic Host Configuration Protocol 2 (dhcp02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | --- |
 | Docker 1 | [Docker 1 (docker01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Docker-1) | 172.16.1.5/24 | --- |
-| Firewall 1 | [Firewall 1 (fw01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1) | WAN -> 172.16.1.250  LAN -> 172.16.1.2/24| --- |
+| Firewall 1 | [Firewall 1 (fw01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1) | WAN -> 10.0.17.250  LAN -> 172.16.1.2/24| --- |
 | Management 1 | [Management 1 (mgmt01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1) | 172.16.1.14/24 | --- |
 | Management 2 | [Management 2 (mgmt02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2) | 172.16.1.16/24 | --- |
 | Util 1 | [Util 1 (util01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util) | 172.16.1.15/24 | --- |
