@@ -1,4 +1,7 @@
-|User
+| User | Password |
+| --- | --- |
+| joe.wizard-loc | Ch@mpl@1n!25 |
+
 # Snapshot
 1. We will begin by taking an initial snap of the firewall VM in our Proxmox environment.
 2. Select your fw01 VM, and navigate to the Snapshot tab in the sidebar.
@@ -53,6 +56,21 @@ IMAGE
 
 ***
 <img width="397" height="277" alt="image" src="https://github.com/user-attachments/assets/45938cb7-11fb-4887-8f07-6c98bc832ca6" />
+
+***
+
+# Network Configuration
+1. Network and Sharing Center -> Ethernet0 -> Properties -> Select Internet Protocol Version (TCP/IPv4) and click Properties
+2. Select "Use the following IP address"
+3. IP Address: 172.16.1.101
+4. Subnet Mask: 255.255.255.0
+5. Default Gateway: 172.16.1.2
+6. Select "Use the following DNS server address"
+7. Preferred DNS Server: 172.16.1.2
+8. Click Ok to save work
+
+***
+<img width="281" height="323" alt="image" src="https://github.com/user-attachments/assets/ad8b4793-933d-4836-8e24-9c901bf5de5d" />
 
 ***
 
