@@ -14,9 +14,9 @@
 # Environment Setup: 
 | Name: | Link to Wiki: | LAN/WAN IP ADDR: | Environment Role: |
 | --- | --- | --- | --- |
-| Domain Controller 1 | [dc01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1) | 172.1.16.12/24 | --- |
-| Domain Controller 2 | [dc02-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2) | 172.1.16.13/24 | --- |
-| Distributed File System 1 | [dfs01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | --- | --- | 
+| Domain Controller 1 | [Domain Controller 1 (dc01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1) | 172.1.16.12/24 | --- |
+| Domain Controller 2 | [Domain Controller 2 (dc02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2) | 172.1.16.13/24 | --- |
+| Distributed File System 1 | [Distributed File System 1 (dfs01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | --- | --- | 
 | Distributed File System 2 | [dfs02-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | --- | --- |
 | Dynamic Host Configuration Protocol 1 | [dhcp01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | --- |
 | Dynamic Host Configuration Protocol 2 | [dhcp02-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | --- |
