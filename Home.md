@@ -1,4 +1,4 @@
-# Group 403s Final Project!
+# Group 403s Final Project! :mage_man: 
 
 # . ݁₊ ⊹ . ݁˖ . ݁Introduction . ݁₊ ⊹ .˖ . ݁
 > Welcome to the SYS-265 final project wiki! This project was made by group 403: Laura Thomas-Roy, Sophia Levasseur, and Owen Kelly.
