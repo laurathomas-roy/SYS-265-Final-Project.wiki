@@ -1,6 +1,10 @@
 **User:** Administrator<br>
 **Password:** default Champlain password
 
+| User | Password |
+| --- | --- |
+| Administrator | default champ pw |
+
 ***
 Use S-Config to set hostname and IP address
 
