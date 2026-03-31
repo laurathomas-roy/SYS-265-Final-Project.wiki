@@ -17,16 +17,16 @@
 | Domain Controller 1 | [Domain Controller 1 (dc01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1) | 172.1.16.12/24 | --- |
 | Domain Controller 2 | [Domain Controller 2 (dc02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2) | 172.1.16.13/24 | --- |
 | Distributed File System 1 | [Distributed File System 1 (dfs01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | --- | --- | 
-| Distributed File System 2 | [dfs02-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | --- | --- |
-| Dynamic Host Configuration Protocol 1 | [dhcp01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | --- |
-| Dynamic Host Configuration Protocol 2 | [dhcp02-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | --- |
-| Docker 1 | [docker01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Docker-1) | 172.16.1.5/24 | --- |
-| Firewall 1 | [fw01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1) | WAN ->  LAN -> 172.16.1.2/24| --- |
-| Management 1 | [mgmt01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1) | 172.16.1.14/24 | --- |
-| Management 2 | [mgmt02-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2) | --- | --- |
-| Util 1 | [util01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util) | 172.16.1.15/24 | --- |
-| Workstation 1 | [wks01-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1) | 172.16.1.101/24 | --- |
-| Workstation 2 | [wks02-403](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2) | 172.16.1.102/24 | --- |
+| Distributed File System 2 | [Distributed File System 2 (dfs02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | --- | --- |
+| Dynamic Host Configuration Protocol 1 | [Dynamic Host Configuration Protocol 1 (dhcp01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | --- |
+| Dynamic Host Configuration Protocol 2 | [Dynamic Host Configuration Protocol 2 (dhcp02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | --- |
+| Docker 1 | [Docker 1 (docker01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Docker-1) | 172.16.1.5/24 | --- |
+| Firewall 1 | [Firewall 1 (fw01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1) | WAN ->  LAN -> 172.16.1.2/24| --- |
+| Management 1 | [Management 1 (mgmt01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1) | 172.16.1.14/24 | --- |
+| Management 2 | [Management 2 (mgmt02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2) | --- | --- |
+| Util 1 | [Util 1 (util01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util) | 172.16.1.15/24 | --- |
+| Workstation 1 | [Workstation 1 (wks01-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1) | 172.16.1.101/24 | --- |
+| Workstation 2 | [Workstation 2 (wks02-403)](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2) | 172.16.1.102/24 | --- |
 
 # Table of Contents: 
 
