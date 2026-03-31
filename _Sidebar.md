@@ -6,12 +6,12 @@
 
 ## ⋆˚˖࿔ [Project](https://github.com/users/laurathomas-roy/projects/2)
 
-## . ݁₊⊹ [[Troubleshooting]]
-
 ## ⋆˙⟡* [[Milestone 1]]
 
 ## ✧°.˙ [[Milestone 2]]
 
 ## .˙✦˖ [[Milestone 3]]
+
+## . ݁₊⊹ [[Troubleshooting]]
 
 ## .✦ ݁˖ [[403 ALERT]]
