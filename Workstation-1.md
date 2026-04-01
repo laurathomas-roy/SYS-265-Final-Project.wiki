@@ -8,18 +8,16 @@
 3. Click Take Snapshot and name your initial snap.
 
 ***
-IMAGE
+<img width="646" height="298" alt="image" src="https://github.com/user-attachments/assets/878072c3-cdc7-487e-bfc9-982acd67855f" />
 
 ***
 
 # Network Adapters
 1. In the same sidebar as the Snapshot tab, navigate to Hardware, click Add, and select Network Device
-* You will add two network devices, one for the LAN and the other for the WAN
-  * WAN -> SYS-265-01-WAN
   * LAN --> SYS-265-02-LAN-GroupH2
 
 ***
-IMAGE
+<img width="617" height="215" alt="image" src="https://github.com/user-attachments/assets/9bb923c9-aa66-4a05-aacd-05d264f0d0a7" />
 
 ***
 
@@ -39,8 +37,8 @@ IMAGE
 # Admin Privileges
 1. In the Windows search type lusrmgr.msc
 2. Right-click on Users and select New User
-3. Username: sophia.levasseur-loc
-4. Full Name: sophia.levasseur-loc
+3. Username: joe.eastman-loc
+4. Full Name: joe.eastman-loc
 5. Description: New Local Admin Acct
 6. Create a password
 7. Select Password never expires and then Create
