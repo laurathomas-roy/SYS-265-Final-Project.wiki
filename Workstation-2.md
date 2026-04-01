@@ -1,6 +1,6 @@
-| User | Password |
-| --- | --- |
-| joe.eastman-loc | Ch@mpl@1n!25 |
+| User | Password | Hostname | IP |
+| --- | --- | --- | --- |
+| joe.eastman-loc | Ch@mpl@1n!25 | w01-forbidden | 172.16.1.102/24 |
 
 # Snapshot
 1. We will begin by taking an initial snap of the firewall VM in our Proxmox environment.
