@@ -1,7 +1,7 @@
-|  | Username | Password |
-| --- | --- | --- |
-| default credentials | admin | pfsense |
-| Updated credentials | admin | Ch@mpl@1n!25 |
+| User | Password | Hostname | WAN IP | LAN IP |
+| --- | --- | --- | --- | --- |
+| admin | Ch@mpl@1n!25 | fw01-forbidden | 10.0.17.2/24 | 172.16.1.2/24 |
+
 
 # Snapshot
 1. We will begin by taking an initial snap of the firewall VM in our Proxmox environment.
@@ -99,6 +99,12 @@
   * No
 
 # fw01 Gui Configuration
+
+| Username | Password | --- |
+| --- | --- | --- |
+| default credentials | admin | pfsense |
+| Updated credentials | admin | Ch@mpl@1n!25 |
+
 1. On your wks open up Chrome
 2. Type in the IP address of your firewall: 10.0.5.2
 3. Click Advanced and then Proceed to 10.0.5.2
