@@ -3,14 +3,17 @@
 | champuser | default champ pw |
 
 
+| User | Password | Hostname | WAN IP | LAN IP |
+| --- | --- | --- | --- | --- |
+| admin | Ch@mpl@1n!25 | fw01-forbidden | 10.0.17.2/24 | 172.16.1.2/24 |
+
+
+
 ***
 
+# IP Configuration
 
-IP SETUP:
-
-Go to Settings -> Advanced Network Settings -> Network and Internet -> Ethernet -> Properties -> Select IPv4 -> Properties -> Change IP, Subnet mask, and Default Gateway
-
-<img width="275" height="101" alt="{B2FFE949-0C60-4ED7-B9CF-80EFB678F5F1}" src="https://github.com/user-attachments/assets/f16f9d8d-0aa7-49ae-a5e2-e4069ae50de9" />
+1. Go to Settings -> Advanced Network Settings -> Network and Internet -> Ethernet -> Properties -> Select IPv4 -> Properties -> Change IP, Subnet mask, and Default Gateway
 
 
 <img width="461" height="112" alt="{3935510B-C67F-41CB-850B-49152D81A446}" src="https://github.com/user-attachments/assets/d25844b8-979a-4f42-a0a8-35f7b85de6af" />
