@@ -1,6 +1,18 @@
 ### Description of Requirement 1: 
 > Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
 
+### Devices Used/Referenced: 
+* Domain Controller 1
+  * [dc01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1)
+* Domain Controller 2
+  * [dc02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2)
+* Workstation 1
+  * [w01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
+* Workstation 2
+  *  [w02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2)
+* Management 1
+  * [mgmt01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1)
+
 # Test 1: 
 ### Verifying the 403 domain login with dc01 offline:
 
