@@ -24,10 +24,9 @@
 
 ***
 
+# Setting Hostname
 
-Changing Host Name:
-
-Go to Settings -> System -> Scroll to About -> Rename This PC
+`Settings -> System -> Scroll to About -> Rename This PC`
 
 <img width="239" height="78" alt="{ECD6E473-4FE7-4C55-B37B-E90D8D9484AD}" src="https://github.com/user-attachments/assets/70da58ba-e147-4b35-a77e-9d2c60ccedf0" />
 
