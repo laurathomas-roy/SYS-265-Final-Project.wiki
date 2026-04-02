@@ -12,6 +12,7 @@
 # Test 2.1: 
 ### This test will verify the DHCP lease from redundant setup with dhcp01 offline.
 1. Shut down dhcp01
+  * `shutdown -h now`
 2. On w01 navigate to command prompt (cmd) and run the following commands: 
   * `ipconfig /release`
   * `ipconfig /renew`
@@ -23,6 +24,7 @@
 # Test 2.2: 
 ### This test will verify the DHCP lease from redundant setup with dhcp02 offline.
 1. Shut down dhcp02
+  * `shutdown -h now`
 2. On w01 navigate to command prompt (cmd) and run the following commands: 
   * `ipconfig /release`
   * `ipconfig /renew`
