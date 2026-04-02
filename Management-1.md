@@ -1,12 +1,6 @@
-| User | Password |
-| --- | --- |
-| champuser | default champ pw |
-
-
-| User | Password | Hostname | WAN IP | LAN IP |
-| --- | --- | --- | --- | --- |
-| admin | Ch@mpl@1n!25 | fw01-forbidden | 10.0.17.2/24 | 172.16.1.2/24 |
-
+| User | Password | Hostname | IP Address |
+| --- | --- | --- | --- |
+| champuser | Ch@mpl@1n!25 | mgmt01-forbidden | 172.16.1.14/24 |
 
 
 ***
