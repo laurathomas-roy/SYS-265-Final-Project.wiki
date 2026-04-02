@@ -13,7 +13,7 @@
 * Management 1
   * [mgmt01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1)
 
-# Test 1: 
+# Test 1.1: 
 ### Verifying the 403 domain login with dc01 offline:
 
 1. Log out of w01, w02, & mgmt01
@@ -26,7 +26,7 @@
   * The user can log in to w01, w02, and mgmt01 while dc01 is turned off
   *  The user can open Tools in AD and create a new user
 
-# Test 2: 
+# Test 1.2: 
 ### Verifying the 403 domain login with dc02 offline:
 
 1. Log out of w01, w02, & mgmt01
