@@ -3,9 +3,9 @@
 
 ### Devices Used/Referenced: 
 * Dynamic Host Configuration Protocol 1
-  * [dhcp01](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1)
+  * [dhcp01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1)
 * Dynamic Host Configuration Protocol 2 
-  * [dhcp02](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
+  * [dhcp02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
 * Workstation 1
   * [w01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
 
