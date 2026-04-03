@@ -9,10 +9,10 @@
 
 # Test 3.1: 
 ### This test will verify Ansible connectivity to other hosts on our domain.
-1. On mgmt02, ping some of the other hosts on our system
+1. On mgmt02, ping some of the other hosts on our system (show both Windows and Linux hosts)
 
-* A successful test will show...
-  * 
+* A successful test will prove...
+  * Connectivity between Ansible and the other hosts on the system, meaning we can continue on to the next tests to run
 
 # Test 3.2: 
 1. ...
