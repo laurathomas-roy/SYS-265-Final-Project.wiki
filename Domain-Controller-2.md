@@ -1,13 +1,29 @@
-**User:** Administrator<br>
-**Password:** default Champlain password
+| User | Password | IP |
+| --- | --- | --- |
+| Administrator | default champ pw | 172.16.1.13/24 |
 
-| User | Password |
-| --- | --- |
-| Administrator | default champ pw |
+# Configuring dc02
+* Password change upon starting up VM
 
 ***
-Use S-Config to set hostname and IP address
+<img width="778" height="227" alt="image" src="https://github.com/user-attachments/assets/f7e38a09-bdb6-4b75-85bf-605a54106df0" />
 
-<img width="653" height="122" alt="{4CD2BCEF-DE34-49AC-B41E-5BE970D87C45}" src="https://github.com/user-attachments/assets/c6af1838-b535-4571-922c-513a87edc895" />
+***
 
-<img width="672" height="171" alt="{6B7CC1D5-8621-434A-9A63-41700276971B}" src="https://github.com/user-attachments/assets/a871dc23-dfa3-41c0-958d-d3e81ef933a1" />
+## Network Config
+1. S-Config setup should be automatically pulled up after startup showing the following screen
+2. Select ****8**** to configure network settings, then ****1**** to configure the IP address
+3. In the Network Adapter settings, we will first select 1 to configure the network adapter address
+  * Select ****S**** for Static IP address
+  * IP: 172.16.1.13
+  * Subnet: 255.255.255.0
+  * Default Gateway: 172.16.1.2
+4. Press enter to continue...
+5. Go back to the network adapter settings and select 2 to set the preferred DNS 
+  * Preferred DNS: 172.16.1.12 
+  * (Note how DNS is now changed to dc01)
+
+## Set Hostname
+1. On the main config page select 2 to set a hostname
+2. Enter new hostname: dc02-forbidden
+3. Type y to allow the machine to restart
