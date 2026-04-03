@@ -3,8 +3,8 @@
 | joe.eastman-loc | Ch@mpl@1n!25 | w01-forbidden | 172.16.1.101/24 |
 
 # Snapshot
-1. We will begin by taking an initial snap of the firewall VM in our Proxmox environment.
-2. Select your fw01 VM, and navigate to the Snapshot tab in the sidebar.
+1. We will begin by taking an initial snap of the Workstation 1 VM in our Proxmox environment.
+2. Select your w01 VM, and navigate to the Snapshot tab in the sidebar.
 3. Click Take Snapshot and name your initial snap.
 
 ***
