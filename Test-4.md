@@ -3,14 +3,14 @@
 ### Description of Requirement 4: 
 > Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook.
 
-# EDIT LATER (THEN DELETE THIS SECTION)
-* For this test we need to install a new application using Ansible that we haven't used in class. I didn't know what we wanted to used so below edit any section that references "the application" with the application we choose to use. Also, edit and add any commands where needed.
-
 ### Devices Used/Referenced: 
 * Management 2
   * [mgmt02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
 * Util 1
   * [util01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util)
+
+# EDIT LATER (THEN DELETE THIS SECTION)
+* For this test we need to install a new application using Ansible that we haven't used in class. I didn't know what we wanted to used so below edit any section that references "the application" with the application we choose to use. Also, edit and add any commands where needed.
 
 # Test 4.1: 
 ### This test will verify that the application was successfully deployed on mgmt02 using Ansible.
