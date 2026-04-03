@@ -7,6 +7,9 @@
 * Management 2
   * [mgmt02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
 
+# DELETE LATER AFTER FIXING: 
+* Check the merits of the tests and how to successfully do them. Verify that they are correct. 
+
 # Test 3.1: 
 ### This test will verify Ansible connectivity to other hosts on our domain.
 1. On mgmt02, ping some of the other hosts on our system (show both Windows and Linux hosts)
@@ -15,6 +18,7 @@
   * Connectivity between Ansible and the other hosts on the system, meaning we can continue on to the next tests to run
 
 # Test 3.2: 
-1. ...
-
- 
+### This test will show interactive commands run via mgmt02 running on other Linux systems on the network. 
+1. On mgmt02, run the following interactive commands:
+  * ansible linux -a "hostname"
+  * ansible linux -a "whoami"
