@@ -1,6 +1,6 @@
-| User | Password | IP |
-| --- | --- | --- |
-| Administrator | default champ pw | 172.16.1.13/24 |
+| User | Password | IP | Host Name |
+| --- | --- | --- | --- |
+| Administrator | default champ pw | 172.16.1.13/24 | dc02-forbid |
 
 # Configuring dc02
 * Password change upon starting up VM
@@ -27,3 +27,14 @@
 1. On the main config page select 2 to set a hostname
 2. Enter new hostname: dc02-forbidden
 3. Type y to allow the machine to restart
+
+# Joining the domain: 
+1 On the main config page, select 1
+2. Choose D to join a domain and type forbidden.local
+3. Enter admin credentials
+  * forbidden\administrator
+
+***
+<img width="450" height="182" alt="image" src="https://github.com/user-attachments/assets/e2067fee-a067-4642-acf9-cce8f31c8de6" />
+
+***
