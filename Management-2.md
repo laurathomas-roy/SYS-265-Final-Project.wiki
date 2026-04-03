@@ -2,11 +2,11 @@
 ***
 | User | Password | Hostname | IP |
 | --- | --- | --- | --- |
-| joe.eastman-loc | Ch@mpl@1n!25 | mgmt02-forbidden | 172.16.1.101/24 |
+| joe.eastman-loc | redacted | mgmt02-forbidden | 172.16.1.16/24 |
 
 # Snapshot
-1. We will begin by taking an initial snap of the Workstation 1 VM in our Proxmox environment.
-2. Select your w01 VM, and navigate to the Snapshot tab in the sidebar.
+1. We will begin by taking an initial snap of the Management 2 VM in our Proxmox environment.
+2. Select your mgmt02 VM, and navigate to the Snapshot tab in the sidebar.
 3. Click Take Snapshot and name your initial snap.
 
 ***
@@ -23,55 +23,65 @@
 
 ***
 
-# Computer Hostname
-1. Open File Explorer
-2. Right-click on This PC
-3. Click Properties
-4. Click on Change Settings
-5. Click Change next to To rename this computer…
-6. Rename: w01-forbidden
+# User Creation
+1. Add a user named joe
+  - `sudo adduser joe`
+2. Add joe to the sudo group
+  - `sudo usermod -aG sudo joe`
+
 
 ***
-<img width="438" height="275" alt="image" src="https://github.com/user-attachments/assets/25159b97-5da0-43a9-90b9-e67d65f7d8fa" />
+-----------PIC-------------------
 
 ***
 
-# Admin Privileges
-1. In the Windows search type lusrmgr.msc
-2. Right-click on Users and select New User
-3. Username: joe.eastman-loc
-4. Full Name: joe.eastman-loc
-5. Description: New Local Admin Acct
-6. Create a password
-7. Select Password never expires and then Create
-8. Add your user to the local administrator's group.
-9. Under Users click on the user you just added
-10. Enter the following information:
+# Changing Hostname
+1. Run hostnamectl command
+  - `sudo hostnamectl set-hostname mgmt02-forbidden`
+2. Navigate to the hostname config file (`/etc/hostname`) and change ubuntu to **mgmt02-forbidden**
 
 ***
-<img width="301" height="306" alt="image" src="https://github.com/user-attachments/assets/a87a2f86-3eed-4d34-bad5-291abe4b5d26" />
+
+----------------PIC------------------
 
 ***
-<img width="359" height="200" alt="image" src="https://github.com/user-attachments/assets/a60b5949-02dd-4f68-b7ca-78e08916054f" />
+
+3. Repeat this process in the `/etc/hosts` file:
 
 ***
-<img width="397" height="277" alt="image" src="https://github.com/user-attachments/assets/45938cb7-11fb-4887-8f07-6c98bc832ca6" />
+
+-----------------PIC-----------------
+
+***
+
+# Disable Root Login
+1. Navigate to `/etc/ssh/sshd_config`
+2. Find "PermitRootLogin", change the yes to no and uncomment:
+
+***
+
+---------------PIC-----------
+
+***
+
+3. Save, reset, and restart the service:
+  - `service ssh restart`
+  - `service ssh start`
 
 ***
 
 # Network Configuration
-1. Network and Sharing Center -> Ethernet0 -> Properties -> Select Internet Protocol Version (TCP/IPv4) and click Properties
-2. Select "Use the following IP address"
-3. IP Address: 172.16.1.101
-4. Subnet Mask: 255.255.255.0
-5. Default Gateway: 172.16.1.2
-6. Select "Use the following DNS server address"
-7. Preferred DNS Server: 172.16.1.2
-8. Click Ok to save work
+1. Navigate to `/etc/netplan/50-cloud-init.yaml`
+2. Edit the file accordingly (save/close via `:wq`):
 
 ***
-<img width="281" height="323" alt="image" src="https://github.com/user-attachments/assets/ad8b4793-933d-4836-8e24-9c901bf5de5d" />
+-------------PIC--------------
 
 ***
 
+3. Apply the changes via `sudo netplan apply`
+4. Check configuration (`ip addr`)
 
+***
+--------------PIC--------------
+***
