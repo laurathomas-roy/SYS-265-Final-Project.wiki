@@ -73,11 +73,20 @@
 ***
 
 # Domain Join 
+1. Go to network settings and change the preferred DNS to dc01 and dc02
 1. Navigate to Control Panel > System & Security > System > Advanced System Settings > Computer name (tab)
 2. Click Change to edit the domain name
+4. Use admin credentials 
+  * forbidden\administrator
 
 ***
-<img width="721" height="306" alt="image" src="https://github.com/user-attachments/assets/bb14ba19-d2b5-4d43-b007-810ba9a1e83c" />
+<img width="305" height="346" alt="image" src="https://github.com/user-attachments/assets/ef133610-25f6-45c5-b4c6-5591e69da7cf" />
+
+***
+<img width="477" height="239" alt="image" src="https://github.com/user-attachments/assets/ae3e2b03-d5a2-4ff1-8692-f46705d4459b" />
+
+***
+<img width="278" height="137" alt="image" src="https://github.com/user-attachments/assets/59f48a5b-9f3e-4d88-b71f-aacb72d47866" />
 
 ***
 
