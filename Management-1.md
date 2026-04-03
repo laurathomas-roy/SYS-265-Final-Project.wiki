@@ -30,7 +30,7 @@
 6. Rename: mgmt01-forbidden
 
 ***
------------PIC---------------
+<img width="348" height="97" alt="image" src="https://github.com/user-attachments/assets/b8fb7e2f-f7f4-42e9-9931-bd974d093424" />
 
 ***
 
