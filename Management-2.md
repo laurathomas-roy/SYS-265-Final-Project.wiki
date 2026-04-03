@@ -85,3 +85,6 @@
 ***
 --------------PIC--------------
 ***
+
+
+# Next steps: add to DNS, realm join
