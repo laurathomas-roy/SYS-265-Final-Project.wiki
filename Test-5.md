@@ -16,12 +16,20 @@
   * [w01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
 * Workstation 2
   * [w02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2)
-
-
+* Add one Linux System- 
+  * Not completed yet❌ 
+  * Maybe we can add mgmt02
 
 # Test 5.1: 
-### This test will show that all Windows systems are connected to 
-1. ...
+### This test will show that all Windows systems are connected to forbidden.local.
+1. On mgmt01, dc01, dc02, dfs01, dfs02, w01, and w02 open Settings and navigate to System Properties
+2. Under the domain section, check that each system says it belongs to the forbidden.local domain. 
 
 # Test 5.2: 
-1. ...
+### 
+1. 
+
+
+
+
+
