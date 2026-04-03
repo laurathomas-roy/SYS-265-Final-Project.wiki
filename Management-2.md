@@ -2,7 +2,7 @@
 | --- | --- | --- | --- |
 | champuser | Ch@mpl@1n!25 | mgmt02-forbidden | 172.16.1.16/24 |
 
-
+[sophias ansible lab documentation](https://github.com/sophialevasseur/SYS-265/wiki/Automation-with-Ansible-%7C-Environment-Setup)
 ***
 # Setting Hostname
 
