@@ -16,9 +16,8 @@
   * [w01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
 * Workstation 2
   * [w02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2)
-* Add one Linux System- 
-  * Not completed yet❌ 
-  * Maybe we can add mgmt02
+* Management 2 
+  * [mgmt02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
 
 # Test 5.1: 
 ### This test will show that all Windows systems are connected to forbidden.local.
@@ -30,11 +29,12 @@
 
 # Test 5.2: 
 ### This test will show that at least one of our Linux systems (mgmt02) has been joined to the forbidden.local domain
-1. 
+1. Open your mgmt02 machine and run the following command: 
+  * `realm list`
 
 
 * A successful test will show that...
-  * mgmt02 has been successfully joined to the forbidden.local domain. 
+  * mgmt02 has been successfully joined to the forbidden.local domain as seen through the realm list command. 
 
 
 
