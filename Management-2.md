@@ -37,12 +37,12 @@
 
 # Changing Hostname
 1. Run hostnamectl command
-  - `sudo hostnamectl set-hostname mgmt02-forbidden`
-2. Navigate to the hostname config file (`/etc/hostname`) and change ubuntu to **mgmt02-forbidden**
+  - `sudo hostnamectl set-hostname mgmt02-forbid`
+2. Navigate to the hostname config file (`/etc/hostname`) and change ubuntu to **mgmt02-forbid**
 
 ***
 
-<img width="198" height="90" alt="image" src="https://github.com/user-attachments/assets/3ab1f4b5-cb53-432b-a995-344749bff3de" />
+<img width="143" height="76" alt="image" src="https://github.com/user-attachments/assets/70de0207-c6dc-43fa-abb9-e61a13714f4b" />
 
 ***
 
@@ -50,7 +50,7 @@
 
 ***
 
-<img width="638" height="209" alt="image" src="https://github.com/user-attachments/assets/c8d3fced-8dee-4a1b-a590-0c4f4dc757f3" />
+<img width="469" height="157" alt="image" src="https://github.com/user-attachments/assets/f64d5edb-30dd-4f95-bf40-e4de2eb1ddd0" />
 
 ***
 
@@ -75,6 +75,7 @@
 2. Edit the file accordingly (save/close via `:wq`):
 
 ***
+# WAITING FOR DC TO BE CONFIGURED FIRST!
 -------------PIC--------------
 
 ***
