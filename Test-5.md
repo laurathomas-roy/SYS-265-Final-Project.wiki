@@ -25,11 +25,16 @@
 1. On mgmt01, dc01, dc02, dfs01, dfs02, w01, and w02 open Settings and navigate to System Properties
 2. Under the domain section, check that each system says it belongs to the forbidden.local domain. 
 
+* A successful test will show that...
+  * All Windows systems are successfully joined to the forbidden.local domain.
+
 # Test 5.2: 
-### 
+### This test will show that at least one of our Linux systems (mgmt02) has been joined to the forbidden.local domain
 1. 
 
 
+* A successful test will show that...
+  * mgmt02 has been successfully joined to the forbidden.local domain. 
 
 
 
