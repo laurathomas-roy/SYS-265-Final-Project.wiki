@@ -12,7 +12,7 @@
 
 ***
 
-### Network Config
+## Network Config
 1. S-Config setup should be automatically pulled up after startup showing the following screen
 
 ***
@@ -40,25 +40,32 @@
 
 ***
 
-5. Go back to the network adapter settings
+5. Go back to the network adapter settings and select 2 to set the preferred DNS 
+  * Preferred DNS: 172.16.1.2
 
-Use S-Config to set hostname and IP address
-<img width="653" height="140" alt="{B92E3221-2D34-43E7-A1AF-471D7DDCE921}" src="https://github.com/user-attachments/assets/720b1366-3e93-45ac-9af8-39e911f7a7f1" />
+6. When set, your IP config should look like this: 
 
-<img width="665" height="178" alt="{CE7EC6C3-56F4-4904-A53B-4BBA6F553C0E}" src="https://github.com/user-attachments/assets/d92abda4-e39c-4f34-8721-0d7ad6d4dc93" />
+***
+<img width="734" height="507" alt="image" src="https://github.com/user-attachments/assets/f9de937d-8ff5-4244-b1ce-263b325e1aaf" />
 
 ***
 
+## Set Hostname
+1. On the main config page select 2 to set a hostname
+2. Enter new hostname: dc01-forbidden
+
 ***
+<img width="682" height="206" alt="image" src="https://github.com/user-attachments/assets/c9de801e-f4fd-4bfa-a7dd-acce09da5f40" />
 
 ***
 
+3. Type y to allow the machine to restart
+
 ***
+<img width="908" height="133" alt="image" src="https://github.com/user-attachments/assets/8083be2e-37ba-4b61-9cf2-bf080b9507f0" />
+
+***
+<img width="407" height="112" alt="image" src="https://github.com/user-attachments/assets/597e2974-d289-4605-94fe-d99c716815e8" />
 
 ***
 
-***
-
-***
-
-***
