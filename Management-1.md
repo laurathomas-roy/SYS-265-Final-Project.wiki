@@ -90,7 +90,29 @@
 
 ***
 
+# Adding dc01 to Server Manager
+1. Open up Server Manager and click Add Roles and Features for mgmt01
+2. Add the following features and install: 
+
+***
+<img width="878" height="838" alt="image" src="https://github.com/user-attachments/assets/8b747275-e165-4c9d-b865-38ad0cc51583" />
+
+***
+
+3. Once the installation is complete, go to All Servers and right-click it, select Add Server, and search dc01-forbid.
+4. Select dc01 and click ok
+
+***
+<img width="646" height="478" alt="image" src="https://github.com/user-attachments/assets/cbacecb8-d700-4914-bc1b-82dd33221412" />
+
+***
+<img width="438" height="314" alt="image" src="https://github.com/user-attachments/assets/1080b2a7-c8fc-4ee9-bf0c-137e5bbb76f3" />
+
+***
 
 
 
 
+***
+
+***
