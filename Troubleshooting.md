@@ -21,3 +21,20 @@ success:
 <img width="1062" height="473" alt="image" src="https://github.com/user-attachments/assets/09e53ea6-9dcb-46c1-bb5e-c597e164d406" />
 
 ***
+
+# Adding dc02 to server manager on mgmt01
+
+***
+<img width="664" height="555" alt="image" src="https://github.com/user-attachments/assets/13332575-ab83-4c79-b734-7f9b313d3e22" />
+
+***
+1. Navigate to PowerShell cmd with option 15
+2. `Enable-NetFirewallRule -DisplayGroup "Remote Event Log Management"`
+3. `Enable-NetFirewallRule -DisplayGroup "Windows Management Instrumentation (WMI)"`
+4. `Enable-NetFirewallRule -DisplayGroup "Remote Service Management"`
+5. Enable-PSRemoting -Force
+6. Start-Service Winmgmt
+7. Start-Service RpcSs
+8. Start-Service EventLog
+
+
