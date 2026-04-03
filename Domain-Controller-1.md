@@ -1,6 +1,6 @@
-| User | Password | IP | 
-| --- | --- | --- |
-| Administrator | redacted | 172.16.1.12/24 |
+| User | Password | IP | Computer Name |
+| --- | --- | --- | --- |
+| Administrator | redacted | 172.16.1.12/24 | forbid.local |
 
 ***
 
@@ -43,7 +43,7 @@
 
 ## Set Hostname
 1. On the main config page select 2 to set a hostname
-2. Enter new hostname: dc01-forbidden
+2. Enter new hostname: dc01-forbid
 3. Type y to allow the machine to restart
 
 ***
