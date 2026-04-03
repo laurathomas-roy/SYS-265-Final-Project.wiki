@@ -1,6 +1,6 @@
 | User | Password | Hostname | IP Address |
 | --- | --- | --- | --- |
-| joe.eastman-loc | redacted | mgmt01-forbidden | 172.16.1.14/24 |
+| joe.eastman-loc | redacted | mgmt01-forbid | 172.16.1.14/24 |
 
 # Snapshot
 1. We will begin by taking an initial snap of the Management 1 VM in our Proxmox environment.
