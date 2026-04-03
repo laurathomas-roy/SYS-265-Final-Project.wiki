@@ -16,15 +16,15 @@
 | --- | --- | --- | --- |
 | Domain Controller 1 | [dc01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1) | 172.1.16.12/24 | Server 2019 Core |
 | Domain Controller 2 | [dc02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2) | 172.1.16.13/24 | Server 2019 Core |
-| Distributed File System 1 | [dfs01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | --- | Server 2019 Core | 
-| Distributed File System 2 | [dfs02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | --- | Server 2019 Core |
-| Dynamic Host Configuration Protocol 1 | [dhcp01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | RockyOS |
-| Dynamic Host Configuration Protocol 2 | [dhcp02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | RockyOS |
-| Docker 1 | [docker01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Docker-1) | 172.16.1.5/24 | Ubuntu |
+| Distributed File System 1 | [dfs01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | --- | Server 2019 Core | 
+| Distributed File System 2 | [dfs02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | --- | Server 2019 Core |
+| Dynamic Host Configuration Protocol 1 | [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | RockyOS |
+| Dynamic Host Configuration Protocol 2 | [dhcp02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | RockyOS |
+| Docker 1 | [docker01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Docker-1) | 172.16.1.5/24 | Ubuntu |
 | Firewall 1 | [fw01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1) | WAN -> 10.0.17.250  LAN -> 172.16.1.2/24| PFSense Firewall between SYS265-WAN and GroupH2-LAN |
 | Management 1 | [mgmt01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1) | 172.16.1.14/24 | Server 2019 GUI |
 | Management 2 | [mgmt02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2) | 172.16.1.16/24 | Ubuntu |
-| Util 1 | [util01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util) | 172.16.1.15/24 | RockyOS |
+| Util 1 | [util01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util) | 172.16.1.15/24 | RockyOS |
 | Workstation 1 | [w01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1) | 172.16.1.101/24 | Windows 10 |
 | Workstation 2 | [w02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2) | 172.16.1.102/24 | Windows 10 |
 
