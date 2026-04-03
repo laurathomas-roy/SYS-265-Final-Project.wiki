@@ -1,6 +1,6 @@
 | User | Password | Hostname | IP Address |
 | --- | --- | --- | --- |
-| champuser | Ch@mpl@1n!25 | mgmt01-forbidden | 172.16.1.14/24 |
+| joe.eastman-loc | redacted | mgmt01-forbidden | 172.16.1.14/24 |
 
 # Snapshot
 1. We will begin by taking an initial snap of the Management 1 VM in our Proxmox environment.
@@ -71,3 +71,17 @@
 <img width="530" height="564" alt="image" src="https://github.com/user-attachments/assets/f42d0356-3866-4772-a255-cbfa45dc3f38" />
 
 ***
+
+# Domain Join 
+1. Navigate to Control Panel > System & Security > System > Advanced System Settings > Computer name (tab)
+2. Click Change to edit the domain name
+
+***
+<img width="721" height="306" alt="image" src="https://github.com/user-attachments/assets/bb14ba19-d2b5-4d43-b007-810ba9a1e83c" />
+
+***
+
+
+
+
+
