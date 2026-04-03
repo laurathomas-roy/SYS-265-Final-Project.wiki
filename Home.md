@@ -26,7 +26,7 @@
 | Management 2 | [mgmt02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2) | 172.16.1.16/24 | Ubuntu |
 | Util 1 | [util01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util) | 172.16.1.15/24 | RockyOS |
 | Workstation 1 | [w01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1) | 172.16.1.101/24 | Windows 10 |
-| Workstation 2 | [w02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2) | 172.16.1.102/24 | Windows 10 |
+| Workstation 2 | [w02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2) | 172.16.1.102/24 | Windows 10 |
 
 # . ݁₊ ⊹ . ݁˖ . ݁Table of Contents . ݁₊ ⊹ .˖ . ݁
 
