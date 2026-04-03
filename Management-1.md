@@ -2,34 +2,72 @@
 | --- | --- | --- | --- |
 | champuser | Ch@mpl@1n!25 | mgmt01-forbidden | 172.16.1.14/24 |
 
+# Snapshot
+1. We will begin by taking an initial snap of the Management 1 VM in our Proxmox environment.
+2. Select your mgmt01 VM, and navigate to the Snapshot tab in the sidebar.
+3. Click Take Snapshot and name your initial snap.
+
+***
+<img width="646" height="298" alt="image" src="https://github.com/user-attachments/assets/878072c3-cdc7-487e-bfc9-982acd67855f" />
 
 ***
 
-# IP Configuration
+# Network Adapters
+1. In the same sidebar as the Snapshot tab, navigate to Hardware, click Add, and select Network Device
+  * LAN --> SYS-265-02-LAN-GroupH2
 
-1. Go to Settings -> Advanced Network Settings -> Network and Internet -> Ethernet -> Properties -> Select IPv4 -> Properties -> Change IP, Subnet mask, and Default Gateway
-
-
-<img width="461" height="112" alt="{3935510B-C67F-41CB-850B-49152D81A446}" src="https://github.com/user-attachments/assets/d25844b8-979a-4f42-a0a8-35f7b85de6af" />
-
-
-<img width="268" height="63" alt="{5B0F876C-43BE-4AB4-AB89-7A341A9A3FFE}" src="https://github.com/user-attachments/assets/7359859a-8525-4411-81a0-e0dfc87c1571" />
-
-
-<img width="316" height="127" alt="{32E9A0E6-E38D-4FCD-8517-A25D9D05D5F3}" src="https://github.com/user-attachments/assets/e3ada853-231a-42b6-8e02-bcdf8f00386b" />
-
-<img width="495" height="324" alt="image" src="https://github.com/user-attachments/assets/5afc18fb-80f7-4d7f-9092-f1634b52f56f" />
-
-
+***
+<img width="617" height="215" alt="image" src="https://github.com/user-attachments/assets/9bb923c9-aa66-4a05-aacd-05d264f0d0a7" />
 
 ***
 
-# Setting Hostname
+# Computer Hostname
+1. Open File Explorer
+2. Right-click on This PC
+3. Click Properties
+4. Click on Change Settings
+5. Click Change next to To rename this computer…
+6. Rename: mgmt01-forbidden
 
-`Settings -> System -> Scroll to About -> Rename This PC`
+***
+-----------PIC---------------
 
-<img width="239" height="78" alt="{ECD6E473-4FE7-4C55-B37B-E90D8D9484AD}" src="https://github.com/user-attachments/assets/70da58ba-e147-4b35-a77e-9d2c60ccedf0" />
+***
 
-<img width="312" height="260" alt="{6A72482A-389E-4E8D-B680-D712F215BDB6}" src="https://github.com/user-attachments/assets/89f417f2-7d09-4c1f-a83a-fbf45c431c06" />
+# Admin Privileges
+1. In the Windows search type lusrmgr.msc
+2. Right-click on Users and select New User
+3. Username: joe.eastman-loc
+4. Full Name: joe.eastman-loc
+5. Description: New Local Admin Acct
+6. Create a password
+7. Select Password never expires and then Create
+8. Add your user to the local administrator's group.
+9. Under Users click on the user you just added
+10. Enter the following information:
 
-<img width="461" height="293" alt="{49F16308-0961-4F8E-9EB8-C3265D478644}" src="https://github.com/user-attachments/assets/e6709326-4ed3-44b3-bbb3-7db152dbccda" />
+***
+<img width="301" height="306" alt="image" src="https://github.com/user-attachments/assets/a87a2f86-3eed-4d34-bad5-291abe4b5d26" />
+
+***
+<img width="605" height="324" alt="image" src="https://github.com/user-attachments/assets/96d091a2-367c-44c1-808c-e22afdca4a4d" />
+
+***
+<img width="397" height="277" alt="image" src="https://github.com/user-attachments/assets/45938cb7-11fb-4887-8f07-6c98bc832ca6" />
+
+***
+
+# Network Configuration
+1. Network and Sharing Center -> Ethernet0 -> Properties -> Select Internet Protocol Version (TCP/IPv4) and click Properties
+2. Select "Use the following IP address"
+3. IP Address: 172.16.1.14
+4. Subnet Mask: 255.255.255.0
+5. Default Gateway: 172.16.1.2
+6. Select "Use the following DNS server address"
+7. Preferred DNS Server: 172.16.1.2
+8. Click Ok to save work
+
+***
+<img width="530" height="564" alt="image" src="https://github.com/user-attachments/assets/f42d0356-3866-4772-a255-cbfa45dc3f38" />
+
+***
