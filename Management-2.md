@@ -31,7 +31,7 @@
 
 
 ***
------------PIC-------------------
+<img width="762" height="474" alt="image" src="https://github.com/user-attachments/assets/ca44f467-ca4e-4bed-ab4b-91a76e3576c7" />
 
 ***
 
@@ -42,7 +42,7 @@
 
 ***
 
-----------------PIC------------------
+<img width="198" height="90" alt="image" src="https://github.com/user-attachments/assets/3ab1f4b5-cb53-432b-a995-344749bff3de" />
 
 ***
 
@@ -50,17 +50,17 @@
 
 ***
 
------------------PIC-----------------
+<img width="638" height="209" alt="image" src="https://github.com/user-attachments/assets/c8d3fced-8dee-4a1b-a590-0c4f4dc757f3" />
 
 ***
 
 # Disable Root Login
 1. Navigate to `/etc/ssh/sshd_config`
-2. Find "PermitRootLogin", change the yes to no and uncomment:
+2. Find "PermitRootLogin", change it no and uncomment:
 
 ***
 
----------------PIC-----------
+<img width="249" height="159" alt="image" src="https://github.com/user-attachments/assets/aeea5d51-5ddd-4f0e-ae63-f8d68ab18021" />
 
 ***
 
