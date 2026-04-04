@@ -56,6 +56,10 @@
 <img width="397" height="277" alt="image" src="https://github.com/user-attachments/assets/45938cb7-11fb-4887-8f07-6c98bc832ca6" />
 
 ***
+<img width="329" height="293" alt="{A41075A1-FDC4-41B6-943C-25C00C35CC50}" src="https://github.com/user-attachments/assets/9908d014-9801-4696-bbb3-42e805d74e77" />
+
+***
+
 
 # Network Configuration
 1. Network and Sharing Center -> Ethernet0 -> Properties -> Select Internet Protocol Version (TCP/IPv4) and click Properties
