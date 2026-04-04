@@ -1,6 +1,6 @@
-| User | Password | IP | Computer Name |
-| --- | --- | --- | --- |
-| Administrator | redacted | 172.16.1.12/24 | forbid.local |
+| User | Password | IP | Domain | Hostname|
+| --- | --- | --- | --- | --- |
+| forbidden\administrator | redacted | 172.16.1.12/24| forbidden.local | dc01-forbid |
 
 ***
 
