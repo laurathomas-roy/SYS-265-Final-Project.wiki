@@ -1,1 +1,3 @@
-Distributed File System 1 setup.
+| User | Password | IP | Domain | Hostname|
+| --- | --- | --- | --- | --- |
+| --- | redacted | --- | forbidden.local | dfs01-forbid |
