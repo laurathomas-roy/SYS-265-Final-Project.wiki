@@ -1,7 +1,6 @@
-| User | Password | Hostname | WAN IP | LAN IP |
-| --- | --- | --- | --- | --- |
-| admin | Ch@mpl@1n!25 | fw01-forbid | 10.0.17.2/24 | 172.16.1.2/24 |
-
+| User | Password | WAN IP | LAN IP | Domain | Hostname|
+| --- | --- | --- | --- | --- | --- |
+| admin | redacted | 10.0.17.2/24 | 172.16.1.2/24 | forbidden.local | fw01-forbid |
 
 # Snapshot
 1. We will begin by taking an initial snap of the firewall VM in our Proxmox environment.
