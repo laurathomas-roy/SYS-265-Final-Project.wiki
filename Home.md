@@ -14,8 +14,8 @@
 # . ݁₊ ⊹ . ݁˖ . Environment Setup . ݁₊ ⊹ .˖ . ݁
 | Name: | Link to Wiki: | LAN/WAN IP ADDR: | Description: |
 | --- | --- | --- | --- |
-| Domain Controller 1 | [dc01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1) | 172.1.16.12/24 | Server 2019 Core |
-| Domain Controller 2 | [dc02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2) | 172.1.16.13/24 | Server 2019 Core |
+| Domain Controller 1 | [dc01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1) | 172.16.1.12/24 | Server 2019 Core |
+| Domain Controller 2 | [dc02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2) | 172.16.1.13/24 | Server 2019 Core |
 | Distributed File System 1 | [dfs01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | --- | Server 2019 Core | 
 | Distributed File System 2 | [dfs02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | --- | Server 2019 Core |
 | Dynamic Host Configuration Protocol 1 | [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | RockyOS |
