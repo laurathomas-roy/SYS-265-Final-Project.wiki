@@ -72,4 +72,16 @@
 
 ***
 
+# Domain Join: 
+
+***
+<img width="668" height="381" alt="{79AEE788-55B6-4E87-84E6-571A4DF3BC18}" src="https://github.com/user-attachments/assets/04347035-c5f7-4c15-b8a8-8ecd7080280c" />
+
+***
+<img width="260" height="136" alt="{1E35075E-45DE-400E-8AAE-C01C9994F55F}" src="https://github.com/user-attachments/assets/aec421ab-0908-4942-9f90-05e51c233335" />
+
+***
+<img width="479" height="338" alt="{5A323630-EADC-47FC-A144-DF6BBDA9B1AC}" src="https://github.com/user-attachments/assets/f38f27df-b663-442e-b8dc-b7afa6ab4ea9" />
+
+***
 
