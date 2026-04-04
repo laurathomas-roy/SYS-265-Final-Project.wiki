@@ -75,4 +75,25 @@
 
 ***
 
+# Domain Joining
+1. Network and Sharing Center -> Ethernet0 -> Properties -> Select Internet Protocol Version (TCP/IPv4) and click Properties
+2. Preferred DNS Server: 172.16.1.12
+3. Alternate DNS Server: 172.16.1.13
+
+***
+<img width="492" height="137" alt="image" src="https://github.com/user-attachments/assets/520902fd-e82f-4335-9006-c51f6bbf0bd7" />
+
+***
+
+4. Search System Properties > View advanced system settings > Computer Name > Change domain
+
+***
+
+<img width="431" height="524" alt="image" src="https://github.com/user-attachments/assets/4a0a05dc-af04-4614-88ca-dc0218e51120" />
+
+***
+
+<img width="404" height="201" alt="image" src="https://github.com/user-attachments/assets/c0a502bd-10cd-4db5-a221-2c22a6f43ecb" />
+
+***
 
