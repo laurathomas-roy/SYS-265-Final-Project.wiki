@@ -110,9 +110,37 @@
 
 ***
 
-
-
+## Adding Roles and Features to dc02-forbid
+1. In Server Manager, go to Add Roles and Features, and navigate to roles: 
+  * Active Directory Domain Services
+2. Install
+***
+<img width="716" height="498" alt="{D3AD608E-F3A6-4ED3-B413-45CDF82B8C98}" src="https://github.com/user-attachments/assets/8e26dba4-51fc-4007-9dbe-78e7c4f3a666" />
 
 ***
 
+3. In the post deployment configuration, go to the flag in the upper right hand corner of server manager and click promote this sserver to a domain controller. 
+4. follow the screenshots below, then install.
+
 ***
+<img width="363" height="142" alt="{900A0924-6080-4670-B883-5CCD9B65B701}" src="https://github.com/user-attachments/assets/ece6b4b0-8f4e-4703-8afe-772708a77414" />
+
+***
+<img width="681" height="394" alt="{B0E08045-4C10-4FFB-A0C1-43F85DC6B78A}" src="https://github.com/user-attachments/assets/b6880cb5-cddc-476e-bca9-bec8d8e1e38f" />
+
+***
+<img width="676" height="336" alt="{A88EFD19-16C4-4FEB-B10A-B9BEEEB23917}" src="https://github.com/user-attachments/assets/bbc0ebaf-7f80-44bf-a33a-483c1c08ab0d" />
+
+***
+<img width="675" height="328" alt="{730E0B7E-DFD4-4577-8372-5224238D1CC1}" src="https://github.com/user-attachments/assets/2f021974-14e7-42f6-87d1-099b564fc32d" />
+
+***
+<img width="665" height="282" alt="{EEA9A08D-5194-4452-A5BC-A9B078606B89}" src="https://github.com/user-attachments/assets/887cb96b-b3bd-4a7d-a84a-2ef3c25fbae1" />
+
+***
+<img width="686" height="502" alt="{D14172D1-E78B-46AD-BAF1-F0DFC366FF00}" src="https://github.com/user-attachments/assets/feb5403b-b22a-46c9-b48a-a70321cabb95" />
+
+***
+
+
+
