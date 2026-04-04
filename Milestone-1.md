@@ -30,7 +30,3 @@ Provide a quick video proving:
 * [Workstation 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2)
 * [Management 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1)
 * [Management 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
-
-## Implementation
-
-
