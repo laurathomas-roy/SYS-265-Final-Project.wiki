@@ -1,6 +1,6 @@
-| User | Password | IP | Host Name |
-| --- | --- | --- | --- |
-| Administrator | default champ pw | 172.16.1.13/24 | dc02-forbid |
+| User | Password | IP | Domain | Hostname|
+| --- | --- | --- | --- | --- |
+| forbidden\administrator | redacted | 172.16.1.13/24 | forbidden.local | dc02-forbid |
 
 # Configuring dc02
 * Password change upon starting up VM
