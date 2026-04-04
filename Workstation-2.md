@@ -92,8 +92,18 @@
 <img width="431" height="524" alt="image" src="https://github.com/user-attachments/assets/4a0a05dc-af04-4614-88ca-dc0218e51120" />
 
 ***
-
 <img width="404" height="201" alt="image" src="https://github.com/user-attachments/assets/c0a502bd-10cd-4db5-a221-2c22a6f43ecb" />
 
 ***
 
+# Enable Firewall Rules
+To allow pinging, we enabled two firewall rules:
+
+***
+<img width="758" height="89" alt="image" src="https://github.com/user-attachments/assets/b1fc5138-bb80-4801-ac3d-13122aa33090" />
+
+***
+<img width="729" height="75" alt="image" src="https://github.com/user-attachments/assets/472e7ac1-1a9c-4b87-ab54-9e7ded92b01c" />
+
+
+***
