@@ -1,6 +1,6 @@
 | User | Password | Hostname | WAN IP | LAN IP |
 | --- | --- | --- | --- | --- |
-| admin | Ch@mpl@1n!25 | fw01-forbidden | 10.0.17.2/24 | 172.16.1.2/24 |
+| admin | Ch@mpl@1n!25 | fw01-forbid | 10.0.17.2/24 | 172.16.1.2/24 |
 
 
 # Snapshot
