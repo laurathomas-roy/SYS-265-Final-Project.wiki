@@ -10,7 +10,7 @@
 
 ***
 
-## Network Config
+# Network Config
 1. S-Config setup should be automatically pulled up after startup showing the following screen
 2. Select ****8**** to configure network settings, then ****1**** to configure the IP address
 3. In the Network Adapter settings, we will first select 1 to configure the network adapter address
@@ -23,7 +23,7 @@
   * Preferred DNS: 172.16.1.12 
   * (Note how DNS is now changed to dc01)
 
-## Set Hostname
+# Set Hostname
 1. On the main config page select 2 to set a hostname
 2. Enter new hostname: dc02-forbidden
 3. Type y to allow the machine to restart
