@@ -29,6 +29,12 @@
 * A successful test will show that...
   * All Windows systems are successfully joined to the forbidden.local domain.
 
+***
+<img width="587" height="170" alt="{9F183D50-8F6F-4A4E-80C0-5A5209F6BFA1}" src="https://github.com/user-attachments/assets/0def3b72-daca-4814-9b1d-4b4618b7ca68" />
+
+***
+
+
 # Test 5.2: 
 ### This test will show that at least one of our Linux systems (mgmt02) has been joined to the forbidden.local domain
 1. Open your mgmt02 machine and run the following command: 
