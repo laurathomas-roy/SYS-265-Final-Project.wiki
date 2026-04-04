@@ -37,4 +37,14 @@ success:
 7. Start-Service RpcSs
 8. Start-Service EventLog
 
+***
+1. On DC02:
+  * `netsh advfirewall firewall set rule group="Windows Management Instrumentation (WMI)" new enable=yes`
+  * `netsh advfirewall firewall set rule group="remote event log management" new enable=yes`
+2. On mgmt01 via powershell:
+  * Set-NetFirewallRule -DisplayGroup 'Windows Management Instrumentation (WMI)' -Enabled true -PassThru
+  * Set-NetFirewallRule -DisplayGroup 'Remote Event Log Management' -Enabled true -PassThru
+
+*** 
+
 
