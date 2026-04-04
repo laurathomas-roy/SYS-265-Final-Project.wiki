@@ -47,4 +47,5 @@ success:
 
 *** 
 
+https://www.cryer.co.uk/brian/windows/hyper-v-server/help_computer_cannot_be_managed.htm
 
