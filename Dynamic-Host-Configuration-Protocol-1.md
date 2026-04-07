@@ -80,11 +80,23 @@
 <img width="1094" height="342" alt="image" src="https://github.com/user-attachments/assets/41517d1a-f2b0-492c-9508-c4bea785c396" />
 
 ***
---------------SECTION ABT DNS-------------
-# Domain Realm Join
-1. sudo apt-get update
+# Realm Join
+1. On mgmt01, navigate to Server Manager > Tools > DNS and create Forward/Reverse lookup records for DHCP01. This allows DNS resolution for DHCP01.
+
+***
+-------PIC----------------
+
+***
+2. To join DHCP01 to the realm, run the following commands:
+* `sudo apt-get update`
+* `sudo apt install realmd samba samba-common oddjob oddjob-mkhomedir sssd sssd-tools adcli`
+* `sudo realm discover forbidden.local`
+* `sudo realm join forbidden.local`
+* `realm list`
+
+***
+<img width="416" height="349" alt="image" src="https://github.com/user-attachments/assets/53b370f1-fab0-4540-8bf6-969df2ddb4c5" />
+
+***
 
 
-
-
-<img width="881" height="467" alt="image" src="https://github.com/user-attachments/assets/1bacaae5-0944-4a08-9fc0-37d70fb8547e" />
