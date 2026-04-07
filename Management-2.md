@@ -74,6 +74,10 @@
 1. Navigate to `/etc/netplan/50-cloud-init.yaml`
 2. Edit the file accordingly (save/close via `:wq`):
 
+<img width="627" height="327" alt="image" src="https://github.com/user-attachments/assets/7a0952dc-a8e9-420e-adec-d7ffba768945" />
+
+
+
 ***
 # WAITING FOR DC TO BE CONFIGURED FIRST!
 -------------PIC--------------
