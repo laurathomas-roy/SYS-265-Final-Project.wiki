@@ -69,7 +69,7 @@
 2. Edit the file accordingly (save/close via `:wq`):
 
 ***
-<img width="850" height="477" alt="image" src="https://github.com/user-attachments/assets/5a84c680-3472-4690-a6e6-3c738d53e015" />
+<img width="853" height="457" alt="image" src="https://github.com/user-attachments/assets/005dc04b-02ef-45f8-9ae0-2204d660b801" />
 
 ***
 
