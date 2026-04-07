@@ -20,5 +20,6 @@ Provide a quick video proving:
 * All Team Members present on their GitHub repo portions referencing their features listed above
 
 ## Network Diagram
+<img width="806" height="339" alt="{C177ACFC-A29C-4A26-ADAC-B66083787F71}" src="https://github.com/user-attachments/assets/9132364b-8862-40db-af9d-3a6684022e6c" />
 
 ## Devices Used/Modified
