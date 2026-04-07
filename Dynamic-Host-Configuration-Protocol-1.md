@@ -1,3 +1,90 @@
 | User | Password | IP | Domain | Hostname|
 | --- | --- | --- | --- | --- |
-| --- | redacted | 172.16.1.10/24 | forbidden.local | dhcp01-forbid |
+| joe | redacted | 172.16.1.10/24 | forbidden.local | dhcp01-forbid |
+
+# Snapshot
+1. We will begin by taking an initial snap of the Management 1 VM in our Proxmox environment.
+2. Select your mgmt01 VM, and navigate to the Snapshot tab in the sidebar.
+3. Click Take Snapshot and name your initial snap.
+
+***
+<img width="646" height="298" alt="image" src="https://github.com/user-attachments/assets/878072c3-cdc7-487e-bfc9-982acd67855f" />
+
+***
+# Network Adapters
+1. In the same sidebar as the Snapshot tab, navigate to Hardware, click Add, and select Network Device
+  * LAN --> SYS-265-02-LAN-GroupH2
+
+***
+<img width="617" height="215" alt="image" src="https://github.com/user-attachments/assets/9bb923c9-aa66-4a05-aacd-05d264f0d0a7" />
+
+***
+# User Creation
+1. Add a user named joe
+  - `sudo adduser joe`
+2. Add joe to the sudo group
+  - `sudo usermod -aG sudo joe`
+
+
+***
+<img width="762" height="474" alt="image" src="https://github.com/user-attachments/assets/ca44f467-ca4e-4bed-ab4b-91a76e3576c7" />
+
+***
+
+# Changing Hostname
+1. Run hostnamectl command
+  - `sudo hostnamectl set-hostname dhcp01-forbid`
+2. Navigate to the hostname config file (`/etc/hostname`) and change ubuntu to **dhcp01-forbid**
+
+***
+
+<img width="157" height="58" alt="image" src="https://github.com/user-attachments/assets/979b4456-15d7-498b-b1e9-67f0d5b2e06b" />
+
+***
+
+3. Repeat this process in the `/etc/hosts` file:
+
+***
+<img width="636" height="210" alt="image" src="https://github.com/user-attachments/assets/fc31cd67-6f18-4f06-a523-7f69b7aa4f72" />
+
+***
+# Disable Root Login
+1. Navigate to `/etc/ssh/sshd_config`
+2. Find "PermitRootLogin", change it no and uncomment:
+
+***
+
+<img width="249" height="159" alt="image" src="https://github.com/user-attachments/assets/aeea5d51-5ddd-4f0e-ae63-f8d68ab18021" />
+
+***
+
+3. Save, reset, and restart the service:
+  - `service ssh restart`
+  - `service ssh start`
+
+***
+
+# Network Configuration
+1. Navigate to `/etc/netplan/50-cloud-init.yaml`
+2. Edit the file accordingly (save/close via `:wq`):
+
+***
+<img width="850" height="477" alt="image" src="https://github.com/user-attachments/assets/5a84c680-3472-4690-a6e6-3c738d53e015" />
+
+***
+
+3. Apply the changes via `sudo netplan apply`
+4. Check configuration (`ip addr`)
+
+***
+<img width="1094" height="342" alt="image" src="https://github.com/user-attachments/assets/41517d1a-f2b0-492c-9508-c4bea785c396" />
+
+***
+--------------SECTION ABT DNS-------------
+# Domain Realm Join
+1. sudo apt-get update
+
+
+
+
+<img width="881" height="467" alt="image" src="https://github.com/user-attachments/assets/1bacaae5-0944-4a08-9fc0-37d70fb8547e" />
