@@ -74,13 +74,8 @@
 1. Navigate to `/etc/netplan/50-cloud-init.yaml`
 2. Edit the file accordingly (save/close via `:wq`):
 
-<img width="627" height="327" alt="image" src="https://github.com/user-attachments/assets/7a0952dc-a8e9-420e-adec-d7ffba768945" />
-
-
-
 ***
-# WAITING FOR DC TO BE CONFIGURED FIRST!
--------------PIC--------------
+<img width="311" height="289" alt="image" src="https://github.com/user-attachments/assets/4bd53206-4d22-4410-a9b7-7f8c60e4d499" />
 
 ***
 
@@ -88,8 +83,26 @@
 4. Check configuration (`ip addr`)
 
 ***
---------------PIC--------------
+<img width="526" height="208" alt="image" src="https://github.com/user-attachments/assets/83857566-af34-4367-8346-13a1f26441bd" />
+
+***
+
+# Domain Join:
+1. On mgmt01 go to Server Manager > Tools > DNS then create a forward and reverse PTR for mgmt02 so the DNS name can be resolved.
+
+***
+<img width="273" height="247" alt="image" src="https://github.com/user-attachments/assets/d77e0c23-0dc2-4be3-a5e9-3665d97fb1b9" />
+
+***
+
+2. To join mgmt02 to the realm, run the following commands: 
+  * `sudo apt-get update`
+  * `sudo apt install realmd samba samba-common oddjob oddjob-mkhomedir sssd sssd-tools adcli`
+  * `sudo realm discover forbidden.local`
+  * `sudo realm join forbidden.local`
+  * `realm list`
+
 ***
 
 
-# Next steps: add to DNS, realm join
+***
