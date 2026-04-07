@@ -84,7 +84,7 @@
 1. On mgmt01, navigate to Server Manager > Tools > DNS and create Forward/Reverse lookup records for DHCP01. This allows DNS resolution for DHCP01.
 
 ***
--------PIC----------------
+<img width="525" height="289" alt="image" src="https://github.com/user-attachments/assets/8536b5c6-6b9f-41c6-b72d-908207e7f64a" />
 
 ***
 2. To join DHCP01 to the realm, run the following commands:
