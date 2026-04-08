@@ -1,6 +1,7 @@
 | User | Password | IP | Domain | Hostname|
 | --- | --- | --- | --- | --- |
 | joe | redacted | 172.16.1.11/24 | forbidden.local | dhcp02-forbid |
+| deployer | redacted | 172.16.1.10/24 | forbidden.local | dhcp02-forbid |
 
 # Snapshot
 1. We will begin by taking an initial snap of the Management 1 VM in our Proxmox environment.
