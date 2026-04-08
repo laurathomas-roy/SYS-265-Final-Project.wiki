@@ -23,3 +23,11 @@ Provide a quick video proving:
 <img width="810" height="341" alt="{C7DB1E37-69FA-4CA0-82F6-64CE137ACC25}" src="https://github.com/user-attachments/assets/20e99342-9348-470f-8aa7-c9ddc575469d" />
 
 ## Devices Used/Modified
+* [Firewall 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1)
+* [Domain Controller 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1)
+* [Domain Controller 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2)
+* [DHCP 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
+* [DHCP 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2)
+* [Management 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1)
+* [Management 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
+* [Util 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util)
