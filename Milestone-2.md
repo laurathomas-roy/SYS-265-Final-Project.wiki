@@ -14,6 +14,7 @@ Provide a quick video proving:
 
 * Redundant Linux DHCP works
 * Ansible Controller and nodes are configured
+  * [Ansible Controller](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Ansible-Controller)
 * Util is domain joined
 * MGMT02 configured
 * Reference Updated Network Diagram, different from Milestone 01
