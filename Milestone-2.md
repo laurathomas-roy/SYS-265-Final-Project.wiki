@@ -30,4 +30,4 @@ Provide a quick video proving:
 * [DHCP 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
 * [Management 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1)
 * [Management 2](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
-* [Util 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util)
+* [Util](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util)
