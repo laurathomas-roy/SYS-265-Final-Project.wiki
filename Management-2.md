@@ -94,7 +94,6 @@
 <img width="273" height="247" alt="image" src="https://github.com/user-attachments/assets/d77e0c23-0dc2-4be3-a5e9-3665d97fb1b9" />
 
 ***
-
 2. To join mgmt02 to the realm, run the following commands: 
   * `sudo apt-get update`
   * `sudo apt install realmd samba samba-common oddjob oddjob-mkhomedir sssd sssd-tools adcli`
@@ -103,6 +102,6 @@
   * `realm list`
 
 ***
-
+<img width="416" height="365" alt="image" src="https://github.com/user-attachments/assets/cd05ffdb-1d39-4454-a048-557c8f373138" />
 
 ***
