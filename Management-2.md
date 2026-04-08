@@ -2,7 +2,8 @@
 ***
 | User | Password | Hostname | IP |
 | --- | --- | --- | --- |
-| joe | redacted | mgmt02-forbidden | 172.16.1.16/24 |
+| joe | redacted | mgmt02-forbid | 172.16.1.16/24 |
+| deployer | redacted | mgmt02-forbid | 172.16.1.16/24 |
 
 # Snapshot
 1. We will begin by taking an initial snap of the Management 2 VM in our Proxmox environment.
