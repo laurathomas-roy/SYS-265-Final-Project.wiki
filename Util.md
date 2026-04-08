@@ -75,13 +75,13 @@
 
 ***
 # Realm Join
-1. On mgmt01, navigate to Server Manager > Tools > DNS and create Forward/Reverse lookup records for DHCP01. This allows DNS resolution for DHCP01.
+1. On mgmt01, navigate to Server Manager > Tools > DNS and create Forward/Reverse lookup records for util01. This allows DNS resolution for util01.
 
 ***
 <img width="394" height="216" alt="image" src="https://github.com/user-attachments/assets/87b8fb70-ac5d-4739-9c0c-780b021c5da0" />
 
 ***
-2. To join DHCP01 to the realm, run the following commands:
+2. To join util01 to the realm, run the following commands:
 * `sudo apt-get update`
 * `sudo apt install realmd samba samba-common oddjob oddjob-mkhomedir sssd sssd-tools adcli`
 * `sudo realm discover forbidden.local`
