@@ -49,8 +49,7 @@
 3. Repeat this process in the `/etc/hosts` file:
 
 ***
-
-<img width="469" height="157" alt="image" src="https://github.com/user-attachments/assets/f64d5edb-30dd-4f95-bf40-e4de2eb1ddd0" />
+<img width="840" height="361" alt="image" src="https://github.com/user-attachments/assets/59b0911c-9fc3-4459-a703-c19de63e7cd3" />
 
 ***
 
