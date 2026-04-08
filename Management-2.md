@@ -1,5 +1,3 @@
-[sophias ansible lab documentation](https://github.com/sophialevasseur/SYS-265/wiki/Automation-with-Ansible-%7C-Environment-Setup)
-***
 | User | Password | Hostname | IP |
 | --- | --- | --- | --- |
 | joe | redacted | mgmt02-forbid | 172.16.1.16/24 |
