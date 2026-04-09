@@ -118,15 +118,19 @@
 3. Configure the DHCP server from `/etc/dhcp/dhcpd.conf`
 
 ***
-<img width="486" height="223" alt="image" src="https://github.com/user-attachments/assets/b31c6c37-706a-4ca7-b8bf-19499de8b040" />
-
-<img width="353" height="184" alt="image" src="https://github.com/user-attachments/assets/5edfe17a-d937-4824-880a-84c71c0374cf" />
-
+<img width="491" height="443" alt="image" src="https://github.com/user-attachments/assets/992c7831-d6da-4f0c-b0ea-14c5279f37cb" />
 
 ***
 4. Restart and test
 
-    sudo systemctl restart isc-dhcp-server
+  sudo systemctl restart isc-dhcp-server
+  sudo systemctl status isc-dhcp-server
+
+***
+<img width="935" height="385" alt="image" src="https://github.com/user-attachments/assets/ae85ed55-66af-4bb6-a1f6-3fca97de6393" />
+
+***
+
 https://linuxvox.com/blog/dhcp-server-for-ubuntu/
 https://www.baeldung.com/linux/multiple-dhcp-servers-network
 https://kb.isc.org/docs/aa-00502
