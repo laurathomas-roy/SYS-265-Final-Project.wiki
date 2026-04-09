@@ -118,7 +118,8 @@
 3. Configure the DHCP server from `/etc/dhcp/dhcpd.conf`
 
 ***
-----------PIC----------
+<img width="486" height="223" alt="image" src="https://github.com/user-attachments/assets/b31c6c37-706a-4ca7-b8bf-19499de8b040" />
+
 <img width="353" height="184" alt="image" src="https://github.com/user-attachments/assets/5edfe17a-d937-4824-880a-84c71c0374cf" />
 
 
