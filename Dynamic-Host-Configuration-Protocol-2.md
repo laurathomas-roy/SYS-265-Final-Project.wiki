@@ -91,10 +91,34 @@
 <img width="407" height="348" alt="image" src="https://github.com/user-attachments/assets/158c61a9-0b62-4392-aea7-3e2f9c4aed8a" />
 
 ***
+# Install DHCP Server
+1. On dhcp02, update and install `isc-dhcp-server`:
 
+  sudo apt update
+  sudo apt install isc-dhcp-server
+
+***
 <img width="554" height="225" alt="image" src="https://github.com/user-attachments/assets/92d07c11-e48f-4513-b595-5c8ddf074fe1" />
 
+***
+2. Configure the network interface from `/etc/default/isc-dhcp-server`
+
+***
+<img width="625" height="314" alt="image" src="https://github.com/user-attachments/assets/a57d87fe-7b60-48b7-8c0e-62b898ad8dd6" />
+
+***
+3. Configure the DHCP server from `/etc/dhcp/dhcpd.conf`
+
+***
 <img width="488" height="395" alt="image" src="https://github.com/user-attachments/assets/bd0aebe6-7c3b-4d72-b192-01328288128b" />
 
+***
+4. Restart and test
+
+  sudo systemctl restart isc-dhcp-server
+  sudo systemctl status isc-dhcp-server
+
+***
 <img width="941" height="384" alt="image" src="https://github.com/user-attachments/assets/7765041e-fdb4-4c1e-af31-0229889f2b40" />
 
+***
