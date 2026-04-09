@@ -102,17 +102,17 @@
 # Install DHCP Server
 1. On dhcp01, update and install `isc-dhcp-server`:
 
-    sudo apt update
-    sudo apt install isc-dhcp-server
+  sudo apt update
+  sudo apt install isc-dhcp-server
 
 ***
---------PIC-------------
+<img width="556" height="227" alt="image" src="https://github.com/user-attachments/assets/c4ca87de-c9dc-4557-b236-7ff85fe1d330" />
 
 ***
 2. Configure the network interface from `/etc/default/isc-dhcp-server`
 
 ***
-----------PIC------------
+<img width="625" height="314" alt="image" src="https://github.com/user-attachments/assets/a57d87fe-7b60-48b7-8c0e-62b898ad8dd6" />
 
 ***
 3. Configure the DHCP server from `/etc/dhcp/dhcpd.conf`
