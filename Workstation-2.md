@@ -105,5 +105,6 @@ To allow pinging, we enabled two firewall rules:
 ***
 <img width="729" height="75" alt="image" src="https://github.com/user-attachments/assets/472e7ac1-1a9c-4b87-ab54-9e7ded92b01c" />
 
-
 ***
+
+<img width="395" height="453" alt="image" src="https://github.com/user-attachments/assets/772058a5-1812-46f8-a131-1cd9940e84eb" />
