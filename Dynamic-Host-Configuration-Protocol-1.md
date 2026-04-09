@@ -118,7 +118,7 @@
 3. Configure the DHCP server from `/etc/dhcp/dhcpd.conf`
 
 ***
-<img width="491" height="443" alt="image" src="https://github.com/user-attachments/assets/992c7831-d6da-4f0c-b0ea-14c5279f37cb" />
+<img width="493" height="443" alt="image" src="https://github.com/user-attachments/assets/a2371ceb-91ab-4187-8fe9-8ad16935c877" />
 
 ***
 4. Restart and test
