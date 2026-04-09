@@ -87,13 +87,11 @@
 
 <img width="395" height="453" alt="image" src="https://github.com/user-attachments/assets/f333dc61-2777-4660-8533-669c661f7e27" />
 
-`ipconfig /all`
 
-<img width="731" height="386" alt="image" src="https://github.com/user-attachments/assets/2beac36d-c7b3-4541-b695-9e85de0796e8" />
 
-<img width="612" height="464" alt="image" src="https://github.com/user-attachments/assets/c02c4099-32fb-43d3-8169-e4b4d0fe5eb4" />
+<img width="617" height="451" alt="image" src="https://github.com/user-attachments/assets/a0eb9e33-c493-4638-8a89-4e642246cdf5" />
 
-<img width="739" height="396" alt="image" src="https://github.com/user-attachments/assets/6dece472-23c5-41ce-8166-294f78f79300" />
+<img width="732" height="537" alt="image" src="https://github.com/user-attachments/assets/8a2e63df-9ff2-42bb-9fa9-accfc1cbad7a" />
 
 
 
