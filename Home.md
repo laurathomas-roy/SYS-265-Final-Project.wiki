@@ -18,8 +18,8 @@
 | Domain Controller 2 | [dc02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2) | 172.16.1.13/24 | Server 2019 Core |
 | Distributed File System 1 | [dfs01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | --- | Server 2019 Core | 
 | Distributed File System 2 | [dfs02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | --- | Server 2019 Core |
-| Dynamic Host Configuration Protocol 1 | [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | RockyOS |
-| Dynamic Host Configuration Protocol 2 | [dhcp02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | RockyOS |
+| Dynamic Host Configuration Protocol 1 | [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | Ubuntu |
+| Dynamic Host Configuration Protocol 2 | [dhcp02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | Ubuntu |
 | Docker 1 | [docker01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Docker-1) | 172.16.1.5/24 | Ubuntu |
 | Firewall 1 | [fw01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1) | WAN -> 10.0.17.250  LAN -> 172.16.1.2/24| PFSense Firewall between SYS265-WAN and GroupH2-LAN |
 | Management 1 | [mgmt01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1) | 172.16.1.14/24 | Server 2019 GUI |
