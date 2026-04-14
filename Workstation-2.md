@@ -113,6 +113,7 @@ From the IPv4 properties, we set it to obtain an IP address automatically:
 
 ***
 We then released and renewed the IP address to get our new DHCP address!
+
 <img width="622" height="448" alt="image" src="https://github.com/user-attachments/assets/50046c04-e52b-4adc-98d0-985919a8653b" />
 
 <img width="733" height="545" alt="image" src="https://github.com/user-attachments/assets/20db88a0-cebc-47a1-85eb-af77e586769d" />
