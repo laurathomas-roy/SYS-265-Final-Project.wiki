@@ -73,8 +73,8 @@
 <img width="439" height="127" alt="image" src="https://github.com/user-attachments/assets/2f4324fa-85e9-42fe-bcea-d45b743ede9a" />
 
 ***
-Ill fix this later I just want to cry rn
 
+# Adding OpenSSH via PowerShell:
 * Run the following commands to add and start up openssh
   * `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
   * `Start-Service sshd`
