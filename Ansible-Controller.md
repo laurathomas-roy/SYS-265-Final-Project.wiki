@@ -8,9 +8,11 @@
   * [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1)
 * DHCP 2
   * [dhcp02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
+* Util 
+  * [util01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util)
 
 # Setting up VMs for Ansible and Installation Process:
-### 1. On mgmt02, dhcp01, and dhcp02, create user accounts named deployer (make sure they all have the same passwords). 
+### 1. On mgmt02, util, dhcp01, and dhcp02, create user accounts named deployer (make sure they all have the same passwords). 
 * Creating a user named deployer
   * `sudo adduser deployer`
 * Creating a password for deployer
@@ -27,7 +29,7 @@
 
 ***
 
-### 2. Create the directory and file /etc/sudoers.d/forbidden on all Linux systems (mgmt02, dhcp01, and dhcp02). This file will allow the deployer user to elevate without having to use credentials, which is necessary for Ansible deployments. Add the following lines to the file: 
+### 2. Create the directory and file /etc/sudoers.d/forbidden on all Linux systems (mgmt02, util, dhcp01, and dhcp02). This file will allow the deployer user to elevate without having to use credentials, which is necessary for Ansible deployments. Add the following lines to the file: 
   * `cd /etc/sudoers.d`
   * `sudo vi forbidden`
 
@@ -47,6 +49,7 @@
   * Copy key to dhcp01/02:
     * `ssh-copy-id -i ~/.ssh/id_ed25519 deployer@dhcp01-forbid`
     * `ssh-copy-id -i ~/.ssh/id_ed25519 deployer@dhcp02-forbid`
+    * `ssh-copy-id -i ~/.ssh/id_ed25519 deployer@util01-forbid`
   * Start the agent:
     * `eval $(ssh-agent)`
   * Increase the time needed before requiring credentials (This sets it to 4 hours in between)
@@ -63,7 +66,7 @@
 
 ***
 
-### 4. Check to see if you can ssh from mgmt02 into dhcp01/02 without password  
+### 4. Check to see if you can ssh from mgmt02 into util and dhcp01/02 without password  
 * `ssh deployer@dhcp01-forbid`
 * `hostname && whoami`
 
@@ -100,15 +103,33 @@
   * `echo dhcp01-forbid >> inventory.txt`
 * Adds the host dhcp02-forbid to the Ansible inventory file:
   * `echo dhcp02-forbid >> inventory.txt`
+* Adds the host util01-forbid to the Ansible inventory file:
+  * `echo util01-forbid >> inventory.txt`
 * Displays the contents of the inventory file to verify hosts:
   * `cat inventory.txt`
 * Tests SSH connectivity to all listed hosts using Ansible’s ping module:
   * `ansible all -m ping -i inventory.txt`
 
 ***
+<img width="438" height="140" alt="image" src="https://github.com/user-attachments/assets/7ea5dcf3-0de6-4484-b00f-4e04145154fd" />
+
+***
 <img width="907" height="441" alt="image" src="https://github.com/user-attachments/assets/e1b9c1c3-8183-46ec-8fc1-4a4176f7fd58" />
 
 ***
 
-# Adding a Playbook: 
+### 7. Adding a playbook  
+* Install the package (From geerlinguy!)
+  * ansible-galaxy install -r requirements.yml
+* Create the playbook fun.yml in the roles directory
+  * cd ansible/roles
+  * sudo vi fun.yml
+* Add the following content to your playbook
 
+***
+Picture of fun.yml
+***
+
+* Run the playbook
+  * ansible-playbook -i inventory.ini fun.yml
+* Once installed, try these commands for a successful install
