@@ -6,9 +6,7 @@
 ### Devices Used/Referenced: 
 * Management 2
   * [mgmt02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
-
-# DELETE LATER AFTER FIXING: 
-* Check the merits of the tests and how to successfully do them. Verify that they are correct. 
+ 
 
 # Test 3.1: 
 ### This test will verify Ansible connectivity to other hosts on our domain.
