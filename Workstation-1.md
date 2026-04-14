@@ -84,17 +84,16 @@
 <img width="479" height="338" alt="{5A323630-EADC-47FC-A144-DF6BBDA9B1AC}" src="https://github.com/user-attachments/assets/f38f27df-b663-442e-b8dc-b7afa6ab4ea9" />
 
 ***
+# Enabling DHCP
+From the IPv4 properties, we set it to obtain an IP address automatically:
 
 <img width="395" height="453" alt="image" src="https://github.com/user-attachments/assets/f333dc61-2777-4660-8533-669c661f7e27" />
 
-
+***
+We then released and renewed the IP address to get our new DHCP address!
 
 <img width="617" height="451" alt="image" src="https://github.com/user-attachments/assets/a0eb9e33-c493-4638-8a89-4e642246cdf5" />
 
 <img width="732" height="537" alt="image" src="https://github.com/user-attachments/assets/8a2e63df-9ff2-42bb-9fa9-accfc1cbad7a" />
-
-
-
-
 
 
