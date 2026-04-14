@@ -21,7 +21,8 @@ Provide a quick video proving:
 * All Team Members present on their GitHub repo portions referencing their features listed above
 
 ## Network Diagram
-<img width="1281" height="638" alt="image" src="https://github.com/user-attachments/assets/6e23ac20-bb68-4571-ba09-64e525149e67" />
+
+![Network Diagram2](https://github.com/user-attachments/assets/6e23ac20-bb68-4571-ba09-64e525149e67)
 
 ## Devices Used/Modified
 * [Firewall 1](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Firewall-1)
