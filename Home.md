@@ -25,8 +25,8 @@
 | Management 1 | [mgmt01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1) | 172.16.1.14/24 | Windows Server 2022 Standard GUI |
 | Management 2 | [mgmt02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2) | 172.16.1.16/24 | Ubuntu 24.04 |
 | Util 1 | [util01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util) | 172.16.1.15/24 | Ubuntu 24.04 |
-| Workstation 1 | [w01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1) | 172.16.1.101/24 | Windows 11 Pro |
-| Workstation 2 | [w02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2) | 172.16.1.102/24 | Windows 11 Pro |
+| Workstation 1 | [w01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1) | DHCP: 172.16.1.100-125/24 | Windows 11 Pro |
+| Workstation 2 | [w02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2) | DHCP: 172.16.1.100-125/24 | Windows 11 Pro |
 
 # . ݁₊ ⊹ . ݁˖ . ݁Table of Contents . ݁₊ ⊹ .˖ . ݁
 
