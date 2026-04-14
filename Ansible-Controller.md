@@ -122,7 +122,7 @@
 * Create the requirements.yml
   - roles: 
     - name: geerlingguy.package
-    - src: geerlingguy.package
+      src: geerlingguy.package
 
 * Install the package (From geerlinguy!)
   * ansible-galaxy install -r requirements.yml
