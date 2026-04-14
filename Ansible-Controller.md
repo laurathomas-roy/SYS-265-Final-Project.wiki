@@ -117,6 +117,14 @@
 <img width="907" height="441" alt="image" src="https://github.com/user-attachments/assets/e1b9c1c3-8183-46ec-8fc1-4a4176f7fd58" />
 
 ***
+<img width="418" height="216" alt="image" src="https://github.com/user-attachments/assets/c3f75307-a2d4-49e3-aa1c-68646141bd5f" />
+
+***
+<img width="972" height="227" alt="image" src="https://github.com/user-attachments/assets/b8520e88-dc20-4d9a-b095-772425e54792" />
+
+***
+<img width="588" height="355" alt="image" src="https://github.com/user-attachments/assets/53477dc4-99b1-4c60-9c30-b2ddfeaf0662" />
+
 
 ### 7. Adding a playbook  
 * Create the requirements.yml
