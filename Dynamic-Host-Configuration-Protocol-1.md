@@ -102,8 +102,10 @@
 # Install DHCP Server
 1. On dhcp01, update and install `isc-dhcp-server`:
 
-    sudo apt update
-    sudo apt install isc-dhcp-server
+```
+sudo apt update
+sudo apt install isc-dhcp-server
+```
 
 ***
 <img width="556" height="227" alt="image" src="https://github.com/user-attachments/assets/c4ca87de-c9dc-4557-b236-7ff85fe1d330" />
