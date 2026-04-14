@@ -27,3 +27,9 @@
 
 * A successful test will show...
   * The application is installed, running, and accessible on util01.
+
+<img width="750" height="377" alt="image" src="https://github.com/user-attachments/assets/a8bfbebe-f139-4745-9e24-c7ab39d33f8c" />
+
+<img width="777" height="812" alt="image" src="https://github.com/user-attachments/assets/c6dfc893-ec29-4282-aff3-46cd0801b189" />
+
+<img width="747" height="421" alt="image" src="https://github.com/user-attachments/assets/310adaad-b7ab-4b44-80fb-015706c1fe05" />
