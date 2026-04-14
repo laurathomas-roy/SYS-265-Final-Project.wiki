@@ -148,3 +148,17 @@
 
 <img width="395" height="453" alt="image" src="https://github.com/user-attachments/assets/771aa5eb-a36f-4dca-af7c-5dca1c800a50" />
 
+# Adding OpenSSH via PowerShell:
+* Run the following commands to add and start up openssh
+  * `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+  * `Start-Service sshd`
+  * `Set-Service -Name sshd -StartupType 'Automatic'`
+  * `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
+  * `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+***
+<img width="711" height="213" alt="image" src="https://github.com/user-attachments/assets/e040dc24-224b-4ff4-883f-626338b1d118" />
+
+<img width="960" height="202" alt="image" src="https://github.com/user-attachments/assets/c03688e4-db20-4629-9784-0bb374855e32" />
+
+***
