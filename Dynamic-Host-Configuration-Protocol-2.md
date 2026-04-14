@@ -94,8 +94,10 @@
 # Install DHCP Server
 1. On dhcp02, update and install `isc-dhcp-server`:
 
-  sudo apt update
-  sudo apt install isc-dhcp-server
+```
+sudo apt update
+sudo apt install isc-dhcp-server
+```
 
 ***
 <img width="554" height="225" alt="image" src="https://github.com/user-attachments/assets/92d07c11-e48f-4513-b595-5c8ddf074fe1" />
@@ -115,8 +117,10 @@
 ***
 4. Restart and test
 
-  sudo systemctl restart isc-dhcp-server
-  sudo systemctl status isc-dhcp-server
+```
+sudo systemctl restart isc-dhcp-server
+sudo systemctl status isc-dhcp-server
+```
 
 ***
 <img width="941" height="384" alt="image" src="https://github.com/user-attachments/assets/7765041e-fdb4-4c1e-af31-0229889f2b40" />
