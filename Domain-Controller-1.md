@@ -73,8 +73,11 @@
 <img width="439" height="127" alt="image" src="https://github.com/user-attachments/assets/2f4324fa-85e9-42fe-bcea-d45b743ede9a" />
 
 ***
+Ill fix this later I just want to cry rn
 
+<img width="711" height="213" alt="image" src="https://github.com/user-attachments/assets/e040dc24-224b-4ff4-883f-626338b1d118" />
 
+<img width="960" height="202" alt="image" src="https://github.com/user-attachments/assets/c03688e4-db20-4629-9784-0bb374855e32" />
 
 
 
