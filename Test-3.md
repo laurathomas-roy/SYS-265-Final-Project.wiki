@@ -20,5 +20,5 @@
 # Test 3.2: 
 ### This test will show interactive commands run via mgmt02 running on other Linux systems on the network. 
 1. On mgmt02, run the following interactive commands:
-  * `ansible linux -a "hostname"`
-  * `ansible linux -a "whoami"`
+  * `ansible all -a "hostname" -i inventory.txt`
+  * `ansible all -a "whoami" -i inventory.txt`
