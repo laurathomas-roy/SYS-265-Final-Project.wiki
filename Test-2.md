@@ -8,15 +8,19 @@
   * [dhcp02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
 * Workstation 1
   * [w01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
+* Domain Controller 1
+  * [dc01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1)
+* Domain Controller 2
+  * [dc02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2)
 
 # Test 2.1: 
 ### This test will verify the DHCP lease from redundant setup with dhcp01 offline.
 1. Shut down dhcp01
   * `shutdown -h now`
 2. On w01 navigate to command prompt (cmd) and run the following commands: 
-  * `ipconfig /release`
-  * `ipconfig /renew`
-  * `ipconfig /all`
+    * `ipconfig /release`
+    * `ipconfig /renew`
+    * `ipconfig /all`
 
 * A successful test will show... 
   * w01 will receive a valid IP address, subnet mask, gateway address, and DNS information while dhcp01 is offline. 
@@ -26,9 +30,9 @@
 1. Shut down dhcp02
   * `shutdown -h now`
 2. On w01 navigate to command prompt (cmd) and run the following commands: 
-  * `ipconfig /release`
-  * `ipconfig /renew`
-  * `ipconfig /all`
+    * `ipconfig /release`
+    * `ipconfig /renew`
+    * `ipconfig /all`
 
 * A successful test will show... 
   * w01 will receive a valid IP address, subnet mask, gateway address, and DNS information while dhcp02 is offline. 
