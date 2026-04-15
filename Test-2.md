@@ -3,44 +3,56 @@
 
 ### Devices Used/Referenced: 
 * Dynamic Host Configuration Protocol 1
-  * [dhcp01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1)
+  * [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1)
 * Dynamic Host Configuration Protocol 2 
-  * [dhcp02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
+  * [dhcp02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
 * Workstation 1
-  * [w01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
+  * [w01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-1)
 * Domain Controller 1
   * [dc01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1)
 * Domain Controller 2
   * [dc02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2)
 
 # Test 2.1: 
-### This test will verify the DHCP lease from redundant setup with dhcp01 offline.
-1. Shut down dhcp01
+## This test will verify the DHCP lease from redundant setup with dhcp01-forbid offline:
+1. Shut down dhcp01-forbid.
   * `shutdown -h now`
-2. On w01 navigate to command prompt (cmd) and run the following commands: 
+2. On w01-forbid navigate to command prompt and run the following commands: 
     * `ipconfig /release`
     * `ipconfig /renew`
     * `ipconfig /all`
 
-* A successful test will show... 
-  * w01 will receive a valid IP address, subnet mask, gateway address, and DNS information while dhcp01 is offline. 
+### A successful test will show... 
+   * w01-forbid will receive a valid IP address, subnet mask, gateway address, and DNS information while dhcp01-forbid is offline. 
+
+***
+_Picture of results for 2.1_
+***
 
 # Test 2.2: 
-### This test will verify the DHCP lease from redundant setup with dhcp02 offline.
-1. Shut down dhcp02
+## This test will verify the DHCP lease from redundant setup with dhcp02-forbid offline:
+1. Shut down dhcp02-forbid.
   * `shutdown -h now`
-2. On w01 navigate to command prompt (cmd) and run the following commands: 
+2. On w01 navigate to command prompt and run the following commands: 
     * `ipconfig /release`
     * `ipconfig /renew`
     * `ipconfig /all`
 
-* A successful test will show... 
-  * w01 will receive a valid IP address, subnet mask, gateway address, and DNS information while dhcp02 is offline. 
+### A successful test will show... 
+  * w01-forbid will receive a valid IP address, subnet mask, gateway address, and DNS information while dhcp02-forbid is offline. 
+
+***
+_Picture of results for 2.2_
+***
 
 # Test 2.3: 
-### This test will show that connectivity between w01 and the default gateway (fw01) remains after the renewal.
-1. After performing the renewal for tests 2.1 & 2.2 on w01, ping the default gateway
-2. Ping both dc01 and dc02 by its hostname
+## This test will show that connectivity between w01-forbid and the default gateway (fw01-forbid) remains after the renewal:
+1. After performing the renewal for tests 2.1 & 2.2 on w01-forbid, ping the default gateway.
+2. Ping both dc01-forbid and dc02-forbid by its hostname.
 
-* A successful test will show...
-  * w01 has a working network connectivity and can resolve hostnames within the forbidden domain. 
+### A successful test will show...
+  * w01-forbid has a working network connectivity and can resolve hostnames within the forbid domain. 
+
+***
+_Picture of results for 2.3_
+***
