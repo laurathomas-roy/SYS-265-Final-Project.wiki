@@ -10,13 +10,13 @@
 
 # Test 3.1: 
 ### This test will verify Ansible connectivity to other hosts on our domain.
-1. On mgmt02, ping the Linux hosts.
+1. On mgmt02, ping the Linux and Windows hosts.
     * `ping 172.16.1.12`
     * `ping 172.16.1.13`
     * `ping 172.16.1.10`
     * `ping 172.16.1.11`
+    * `ping 172.16.1.14`
     * `ping 172.16.1.15`
-
 
 * A successful test will prove...
   * Connectivity between Ansible and the other hosts on the system, meaning we can continue on to the next tests to run
@@ -26,3 +26,4 @@
 1. On mgmt02, run the following interactive commands:
   * `ansible all -a "hostname" -i inventory.txt`
   * `ansible all -a "whoami" -i inventory.txt`
+  * `
