@@ -26,4 +26,4 @@
 1. On mgmt02, run the following interactive commands:
   * `ansible all -a "hostname" -i inventory.txt`
   * `ansible all -a "whoami" -i inventory.txt`
-  * `
+  * `ansible windows -m setup -i inventory.txt -u joe-deployer@forbidden.local --ask-pass`
