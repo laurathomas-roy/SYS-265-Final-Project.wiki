@@ -2,10 +2,52 @@
 > Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
 
 ### Devices Used/Referenced: 
-* ...
+* Management 2
+  * [mgmt01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-1)
+* Dynamic Host Configuration Protocol 1
+  * [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1)
 
 # Test 6.1: 
-1. ...
+## Verify AD group exists
+1. On mgmt01-forbid, open Active Directory Users and Computers.
+2. Locate the group linux-admins.
+
+### A successful test will show that...
+  * The linux-admins group exists in AD.
+
+***
+*Insert Picture of linux-admin group*
+***
 
 # Test 6.2: 
-1. ...
+## Verify group member can sudo on Linux:
+1. Add a domain user to linux-admins.
+2. Log on to a Linux machine (dhcp01-forbid) as that user.
+3. Run the following command:
+    * `sudo whoami`
+
+
+### A successful test will show that...
+  * The command returns root.
+
+***
+*Insert picture of whoami returning as root*
+***
+
+# Test 6.3:
+## Verify that a user who isn't in the group can not sudo in:
+1. Log in as a domain user who is not part of linux-admins group.
+2. Run the following command: 
+    * sudo whoami
+
+### A successful test will show...
+The command is denied or the user does not have sudo rights.
+
+
+
+
+
+
+
+
+
