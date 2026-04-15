@@ -5,26 +5,30 @@
 
 ### Devices Used/Referenced: 
 * Management 2
-  * [mgmt02-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
+  * [mgmt02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
 * Util 1
-  * [util01-forbidden](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util)
+  * [util01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util)
 
 # Test 4.1: 
-### This test will verify that the application was successfully deployed on mgmt02 using Ansible.
-1. On mgmt02, run the playbook command that installs the new fun 
+## This test will verify that the application was successfully deployed on mgmt02-forbid using Ansible:
+1. On mgmt02-forbid, run the playbook command that installs the new application.
   * `ansible-playbook -i inventory.txt fun.yml`
 
-* A successful test will show...
+### A successful test will show...
   * The playbook was successfully run without errors.
 
+***
+_Picture of a successful test_
+***
+
 # Test 4.2: 
-### This test will verify that the new application was installed and is running on util01
-1. Log into util01 and check the status of the applications package with the following command: 
+## This test will verify that the new application was installed and is running on util01-forbid:
+1. Log into util01-forbid and check the status of the applications package with the following command: 
   * `echo "joe" | figlet | cowsay | lolcat -a`
   * `cmatrix`
 
-* A successful test will show...
-  * The application is installed, running, and accessible on util01.
+### A successful test will show...
+  * The application is installed, running, and accessible on util01-forbid.
 
 ***
 <img width="559" height="316" alt="image" src="https://github.com/user-attachments/assets/f9841788-130b-4253-9e34-8181f4577e2d" />
