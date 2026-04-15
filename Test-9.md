@@ -24,21 +24,21 @@ _picture of a successful test_
 
 # Test 9.2: 
 ## Verify the correct wallpaper is being displayed:
-1. Show 
+1. Open mgmt01-forbid, w01-forbid, and w02-forbid and confirm the wallpaper is displayed on the three machines. 
 
 ### A successful test will show that...
-  * 
+  * All three systems display the corporate wallpaper.
 
 ***
 _picture of a successful test_
 ***
 
 # Test 9.3: 
-##
-1. ...
+## Verify users can't override the policy and change the wallpaper manually. 
+1. On mgmt01-forbid, go to Settings and try to change the wallpaper. 
 
 ### A successful test will show that...
-  * 
+  * The wallpaper cannot be changed by users, proving that the GPO was properly applied.
 
 ***
 _picture of a successful test_
