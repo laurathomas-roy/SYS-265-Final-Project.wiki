@@ -16,7 +16,7 @@
   * The linux-admins group exists in AD.
 
 ***
-*Insert Picture of linux-admin group*
+_Insert Picture of linux-admin group_
 ***
 
 # Test 6.2: 
@@ -26,12 +26,11 @@
 3. Run the following command:
     * `sudo whoami`
 
-
 ### A successful test will show that...
   * The command returns root.
 
 ***
-*Insert picture of whoami returning as root*
+_Insert picture of whoami returning as root_
 ***
 
 # Test 6.3:
@@ -41,13 +40,8 @@
     * sudo whoami
 
 ### A successful test will show...
-The command is denied or the user does not have sudo rights.
+  * The command is denied or the user does not have sudo rights.
 
-
-
-
-
-
-
-
-
+***
+_Successful test Picture_
+***
