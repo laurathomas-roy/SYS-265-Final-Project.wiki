@@ -21,11 +21,15 @@
 ### This test will verify that the new application was installed and is running on util01
 1. Log into util01 and check the status of the applications package with the following command: 
   * `echo "joe" | figlet | cowsay | lolcat -a`
+  * `cmatrix`
 
 * A successful test will show...
   * The application is installed, running, and accessible on util01.
 
 ***
 <img width="559" height="316" alt="image" src="https://github.com/user-attachments/assets/f9841788-130b-4253-9e34-8181f4577e2d" />
+
+***
+<img width="1273" height="852" alt="image" src="https://github.com/user-attachments/assets/80f89b48-0b20-42d8-a504-0a9e99329ff1" />
 
 ***
