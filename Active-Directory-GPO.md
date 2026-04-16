@@ -1,2 +1,82 @@
-This will be the documentation for the AD GPO Setup:))))
+### Tasks: 
+1. AD security group: linux-admins (sudo to root on one of the linux systems) 
+2. GPO wallpaper (w1,w2,mgmt1) 
+3. domain group policy: RDP between w1,w2 
+4. profiles and shares on DFS 
+
+# Prepare an OU, User, & Workstation:
+> Before we get into configuring a Group Policy Object (GPO) within Active Directory (AD), we need to create an Organizational Unit (OU). 
+ 
+1. On mgmt02-forbid open **Server Manager**.
+2. Navigate to **Tools** and select **Active Directory Users and Computers**.
+3. Right-click on **forbid.local**, select **New**, then choose **Organizational Unit**.
+4. Name your OU "Forbidden", check **Protect unit from accidental deletion**, then click **Ok**.
+5. Move mgmt01-forbid, w01-forbid, w02-forbid, and an admin user to the Forbidden OU.
+
+***
+<img width="464" height="297" alt="image" src="https://github.com/user-attachments/assets/d78f873d-a7a8-4011-8105-3856e67c7512" />
+
+***
+
+# Creating a Security Group: linux-admins
+## Creating the Group: 
+1. Right-click on the new Forbidden OU and select **New** > **Group**.
+2. Configure the Security Group to have the following elements: 
+* Group Name: 
+  * linux-admins
+* Group Scope: 
+  * Global
+* Group Type: 
+  * Security
+3. Click **Ok** to save the group. 
+
+***
+<img width="609" height="216" alt="image" src="https://github.com/user-attachments/assets/8bae70c8-3dc7-40c7-8b36-982e8ad202e9" />
+
+***
+
+## Adding users to the group: 
+1. Right-click on linux-admins and select **Properties**.
+2. Go to the **Members** tab and click **Add**. 
+3. Search for the users you want to grant access to the linux-admin group and click **Ok**. 
+
+***
+<img width="401" height="211" alt="image" src="https://github.com/user-attachments/assets/00672cfe-cc3b-4410-a020-1443d08a426d" />
+
+***
+
+## Granting permissions on a Linux system (dhcp01-forbid): 
+1. Edit the sudoers file to have the following lines:
+  * `sudo vi /etc/sudoers.d/forbidden`
+    * linux-admins@forbidden.local ALL=(ALL:ALL) ALL
+
+***
+<img width="639" height="161" alt="image" src="https://github.com/user-attachments/assets/422a4d5e-1423-49c1-a8ea-e6f6be6f1475" />
+
+***
+
+# GPO wallpaper
+## Creating the Policy: 
+1. In **Server Manager**, navigate to **Tools**, and select **Group Policy Management**.
+2. Right-click on the Forbidden OU and select **Create a GPO in this domain, and Link it here**.
+3. Name the GPO Wallpaper Policy. 
+
+***
+_Picture of wallpaper policy GPO_
+***
+
+## Configuring the Policy: 
+1. Right-click on **Wallpaper Policy**, select **Edit**, and navigate to **User Configuration** > **Administrative Templates** > **Desktop** > **Desktop**.
+2. Double-click on **Desktop Wallpaper**, set it to **Enabled**, and then specify the path to the wallpaper image. 
+
+***
+_Picture of the config_
+***
+
+## Applying the Policy: 
+1. Right-click on the Forbidden OU, select **Link an Existing GPO**, and then select Wallpaper Policy. 
+
+* Source: 
+  * https://learn.microsoft.com/en-us/answers/questions/2186101/how-to-apply-different-wallpapers-for-different-us
+  * https://www.prajwaldesai.com/deploy-desktop-background-wallpaper-using-group-policy/
 
