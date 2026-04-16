@@ -23,12 +23,13 @@
 # Test 6.2: 
 ## Verify group member can sudo on Linux:
 1. Add a domain user to linux-admins.
-2. Log on to a Linux machine (dhcp01-forbid) as that user.
+2. Log on to a Linux machine (dhcp01-forbid) as our normal joe user.
 3. Run the following command:
+    * `su joe.eastman-adm@forbidden.local`
     * `sudo whoami`
 
 ### A successful test will show that...
-  * The command returns root.
+  * The command returns root, showing that our linux-admins group has root privileges.
 
 ***
 <img width="466" height="86" alt="image" src="https://github.com/user-attachments/assets/2d29be79-d92f-4102-ac44-a99a86c5524e" />
@@ -37,14 +38,16 @@
 
 # Test 6.3:
 ## Verify that a user who isn't in the group can not sudo in:
-1. SSH as a domain user who is not part of linux-admins group.
-2. Run the following command: 
-    * sudo whoami
+1. Add a domain user to linux-admins.
+2. Log on to a Linux machine (dhcp01-forbid) as our normal joe user.
+3. Run the following command:
+    * `su test@forbidden.local`
+    * `sudo whoami`
 
 ### A successful test will show...
-  * The command is denied or the user does not have sudo rights.
+  * The command is denied, showing that the user does not have sudo rights.
 
 ***
-_Successful test Picture_
-***
+<img width="391" height="160" alt="image" src="https://github.com/user-attachments/assets/4e9aecc1-da7a-416e-850f-b7edeec52c58" />
+
 ***
