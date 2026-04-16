@@ -58,16 +58,42 @@
 # Domain Group Policy: RDP between w1,w2
 ## Creating RDP Group Policy: 
 1. Open **Server Manager** and navigate to **Tools** > **Group Policy Management**.
-2. Right-click on the Forbidden OU and select **Create a GPO in this domain, and Link it here**.
-3. Add w01-forbid, w02-forbid, and joe.eastman-adm to the security filtering.
+2. Right-click **Group Policy Objects** and select **New**. 
+3. Name the new GPO _Enable Remote Desktop_ and click **Ok**. 
+
+***
+<img width="416" height="137" alt="image" src="https://github.com/user-attachments/assets/82ba3e82-91c9-4669-9958-e32219490ccd" />
+
+***
 
 ## Enabling Remote Desktop: 
-1. On mgmt01-forbid, navigate to **Computer Configuration** > **Policies** > **Administrative Templates** > **Windows Components** > **Remote Desktop Services** > **Remote Desktop Session Host** > **Connections**.
+1. Right-click the new GPO and select **Edit** to open **Group Policy Management Editor**. 
+2. Navigate to **Computer Configuration** > **Policies** > **Administrative Templates** > **Windows Components** > **Remote Desktop Services** > **Remote Desktop Session Host** > **Connections**.
+3. Double-click **Allow users to connect remotely by using Remote Desktop Services**, select **Enabled**, **Apply**, then **Ok**.
+4. Under the same **Remote Desktop Session Host folder**, select **Security**, double-click on **Require user authentication for remote connections by using network level authentication**, select **Enabled**, and **Ok**. 
 
+***
+<img width="374" height="112" alt="image" src="https://github.com/user-attachments/assets/96e62e3d-2a3a-4e40-8887-f0ef82d5f9af" />
+
+***
+<img width="371" height="146" alt="image" src="https://github.com/user-attachments/assets/acefa3f3-c248-4935-8285-17db91b15358" />
+
+***
 
 ## Configuring Firewall Rules: 
-1. 
+1. Still in the **Group Policy Management Editor**, navigate to **Computer Configurations** > **Policies** > **Windows Settings** > **Security Settings** > **Windows Defender Firewall with Advanced Security** > W**indows Defender Firewall with Advanced Security** > **Inbound Rules**.
+2. Right-click on **Inbound Rules** and select **New Rule**.
+3. In the **New Inbound Rule Wizard**...
+  * Select **Predefined**, click the dropdown menu, select **Remote Desktop**, then click **Next**.
+  * Predefined rules should already be set up properly, click **Next**.
+  * Select **Allow the Connection**, then **Finish**. 
 
+## Apply the GPO to the Forbidden OU: 
+1. Take your Enable Remote Desktop GPO and drag it to the forbidden OU, then select yes to link it to the OU
+2. Open up CMD and force a refresh for group policy
+  * `gpupdate /force`
+3. Navigate to your Windows Firewall via the Start menu and go to your inbound rules.
+4. Ensure Remote Desktop - User Mode is set to enabled and that it has a green tick next to it so there won't be any firewall issues.
 
 
 
