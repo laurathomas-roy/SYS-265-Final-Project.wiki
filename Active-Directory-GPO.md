@@ -55,6 +55,22 @@
 
 ***
 
+# Domain Group Policy: RDP between w1,w2
+## Creating RDP Group Policy: 
+1. Open **Server Manager** and navigate to **Tools** > **Group Policy Management**.
+2. Right-click on the Forbidden OU and select **Create a GPO in this domain, and Link it here**.
+3. Add w01-forbid, w02-forbid, and joe.eastman-adm to the security filtering.
+
+## Enabling Remote Desktop: 
+1. On mgmt01-forbid, navigate to **Computer Configuration** > **Policies** > **Administrative Templates** > **Windows Components** > **Remote Desktop Services** > **Remote Desktop Session Host** > **Connections**.
+
+
+## Configuring Firewall Rules: 
+1. 
+
+
+
+
 # GPO wallpaper
 ## Creating the Policy: 
 1. In **Server Manager**, navigate to **Tools**, and select **Group Policy Management**.
@@ -76,7 +92,14 @@ _Picture of the config_
 ## Applying the Policy: 
 1. Right-click on the Forbidden OU, select **Link an Existing GPO**, and then select Wallpaper Policy. 
 
-* Source: 
-  * https://learn.microsoft.com/en-us/answers/questions/2186101/how-to-apply-different-wallpapers-for-different-us
-  * https://www.prajwaldesai.com/deploy-desktop-background-wallpaper-using-group-policy/
+
+
+
+
+# Sources: 
+  * Wallpaper GPO
+    * https://learn.microsoft.com/en-us/answers/questions/2186101/how-to-apply-different-wallpapers-for-different-us
+    * https://www.prajwaldesai.com/deploy-desktop-background-wallpaper-using-group-policy/
+  * RDP
+    * https://learn.microsoft.com/en-us/answers/questions/1659509/group-policy-enable-remote-desktop-on-pcs-select-a
 
