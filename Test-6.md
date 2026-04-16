@@ -16,7 +16,8 @@
   * The linux-admins group exists in AD.
 
 ***
-_Insert Picture of linux-admin group_
+<img width="454" height="281" alt="image" src="https://github.com/user-attachments/assets/7caed104-7c34-4e23-a964-ba81ecbb55d7" />
+
 ***
 
 # Test 6.2: 
@@ -35,7 +36,7 @@ _Insert picture of whoami returning as root_
 
 # Test 6.3:
 ## Verify that a user who isn't in the group can not sudo in:
-1. Log in as a domain user who is not part of linux-admins group.
+1. SSH as a domain user who is not part of linux-admins group.
 2. Run the following command: 
     * sudo whoami
 
