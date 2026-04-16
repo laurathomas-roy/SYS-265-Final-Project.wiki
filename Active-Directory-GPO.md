@@ -47,7 +47,7 @@
 
 ## Granting permissions on a Linux system (dhcp01-forbid): 
 1. Edit the sudoers file to have the following lines:
-  * `sudoedit /etc/sudoers
+  * `sudoedit /etc/sudoers`
     * _%linux-admins@forbidden.local ALL=(ALL:ALL) ALL_
 
 ***
