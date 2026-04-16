@@ -31,7 +31,8 @@
   * The command returns root.
 
 ***
-_Insert picture of whoami returning as root_
+<img width="466" height="86" alt="image" src="https://github.com/user-attachments/assets/2d29be79-d92f-4102-ac44-a99a86c5524e" />
+
 ***
 
 # Test 6.3:
@@ -45,4 +46,5 @@ _Insert picture of whoami returning as root_
 
 ***
 _Successful test Picture_
+***
 ***
