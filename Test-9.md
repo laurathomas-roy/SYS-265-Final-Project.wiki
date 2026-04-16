@@ -12,7 +12,7 @@
 # Test 9.1: 
 ## Verify that the wallpaper GPO is applied:
 1. On mgmt01-forbid, w01-forbid, and w02-forbid run the following command: 
-    * gpupdate /force
+    * `gpupdate /force`
 2. Log off and back on if necessary.
 
 ### A successful test will show that...
