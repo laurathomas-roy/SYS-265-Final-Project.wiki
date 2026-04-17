@@ -108,6 +108,12 @@
 
 ***
 
+## Troubleshooting: 
+
+***
+<img width="853" height="529" alt="image" src="https://github.com/user-attachments/assets/b9f63fd3-1d09-46e3-91ed-32315d45ceb6" />
+
+***
 
 
 # GPO wallpaper
