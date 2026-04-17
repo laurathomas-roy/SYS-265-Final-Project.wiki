@@ -17,7 +17,11 @@
   * The remote desktop GPO was applied on both w01-forbid and w02-forbid.
 
 ***
-_picture of a successful test_
+<img width="401" height="168" alt="image" src="https://github.com/user-attachments/assets/88a16541-3264-43a8-9dc8-fe12b94ec2f6" />
+
+***
+
+
 ***
 
 # Test 8.2: 
