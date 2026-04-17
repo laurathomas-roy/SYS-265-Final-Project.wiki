@@ -88,12 +88,25 @@
   * Predefined rules should already be set up properly, click **Next**.
   * Select **Allow the Connection**, then **Finish**. 
 
+***
+<img width="298" height="83" alt="image" src="https://github.com/user-attachments/assets/7860556d-b31c-4a09-8e5f-3e51b4c30785" />
+
+***
+<img width="589" height="186" alt="image" src="https://github.com/user-attachments/assets/1fa0237a-077b-45a8-b1fe-ee313fe18d4f" />
+
+***
+
 ## Apply the GPO to the Forbidden OU: 
 1. Take your Enable Remote Desktop GPO and drag it to the forbidden OU, then select yes to link it to the OU
 2. Open up CMD and force a refresh for group policy
   * `gpupdate /force`
 3. Navigate to your Windows Firewall via the Start menu and go to your inbound rules.
 4. Ensure Remote Desktop - User Mode is set to enabled and that it has a green tick next to it so there won't be any firewall issues.
+
+***
+<img width="356" height="164" alt="image" src="https://github.com/user-attachments/assets/1ab0eb84-54b2-4d63-a9c6-0832876c3cc7" />
+
+***
 
 
 
