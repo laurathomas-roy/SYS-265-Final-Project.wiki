@@ -45,3 +45,16 @@
 <img width="714" height="148" alt="image" src="https://github.com/user-attachments/assets/674a5130-dfc5-41fb-a00d-579e4530eaf2" />
 
 ***
+# Joining the domain: 
+1 On the main config page, select 1
+2. Choose D to join a domain and type forbidden.local
+3. Enter admin credentials
+  * forbidden\administrator
+
+***
+<img width="650" height="134" alt="image" src="https://github.com/user-attachments/assets/d0069286-367b-4ec0-b70d-34d68eb2b703" />
+
+***
+
+
+
