@@ -31,10 +31,10 @@
 <img width="419" height="142" alt="image" src="https://github.com/user-attachments/assets/1b4cdda1-154c-45d5-9d04-37c48e335b87" />
 
 ***
-<img width="839" height="516" alt="image" src="https://github.com/user-attachments/assets/8cd9661b-107c-42ed-abaa-d89266e3fc13" />
+<img width="463" height="380" alt="image" src="https://github.com/user-attachments/assets/f41654e5-b1f1-4dfc-b892-b73c6bfdcbe7" />
 
 ***
-<img width="629" height="391" alt="image" src="https://github.com/user-attachments/assets/84b9b817-e961-4476-b9a1-f91260fe3e2b" />
+<img width="436" height="291" alt="image" src="https://github.com/user-attachments/assets/548caf28-19f4-4d92-841f-b3faef3f8112" />
 
 ***
 ## Set Hostname
@@ -52,6 +52,8 @@
   * forbidden\administrator
 
 ***
-<img width="450" height="182" alt="image" src="https://github.com/user-attachments/assets/e2067fee-a067-4642-acf9-cce8f31c8de6" />
+<img width="658" height="236" alt="image" src="https://github.com/user-attachments/assets/ee7466ba-9508-421b-abe2-349f3ec2855e" />
+
+
 
 ***
