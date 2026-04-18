@@ -16,8 +16,8 @@
 | --- | --- | --- | --- |
 | Domain Controller 1 | [dc01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-1) | 172.16.1.12/24 | Windows Server 2022 Standard Core |
 | Domain Controller 2 | [dc02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Domain-Controller-2) | 172.16.1.13/24 | Windows Server 2022 Standard Core |
-| Distributed File System 1 | [dfs01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | --- | Windows Server 2022 Standard Core | 
-| Distributed File System 2 | [dfs02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | --- | Windows Server 2022 Standard Core |
+| Distributed File System 1 | [dfs01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-1) | 172.16.1.3/24 | Windows Server 2022 Standard Core | 
+| Distributed File System 2 | [dfs02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Distributed-File-System-2) | 172.16.1.4/24 | Windows Server 2022 Standard Core |
 | Dynamic Host Configuration Protocol 1 | [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1) | 172.16.1.10/24 | Ubuntu 24.04 |
 | Dynamic Host Configuration Protocol 2 | [dhcp02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2) | 172.16.1.11/24 | Ubuntu 24.04 |
 | Docker 1 | [docker01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Docker-1) | 172.16.1.5/24 | Ubuntu 24.04 |
