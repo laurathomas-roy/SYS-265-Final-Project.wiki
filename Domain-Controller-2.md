@@ -9,6 +9,14 @@
 <img width="778" height="227" alt="image" src="https://github.com/user-attachments/assets/f7e38a09-bdb6-4b75-85bf-605a54106df0" />
 
 ***
+# Change SID
+Because the VMs were created using a duplicate template, the SIDs are the same. We need to change this to join to the domain.
+
+1. Run `C:\Windows\system32\Sysprep\sysprep.exe` (ignore all my failed attempts)
+
+<img width="734" height="317" alt="image" src="https://github.com/user-attachments/assets/9e4a57b6-8ab6-4d75-81f6-081b0e03a3e5" />
+
+2. Wait for reboot. Check if steps to domain-join can be completed.
 
 # Network Config
 1. S-Config setup should be automatically pulled up after startup showing the following screen
@@ -28,6 +36,7 @@
 2. Enter new hostname: dc02-forbidden
 3. Type y to allow the machine to restart
 
+***
 # Joining the domain: 
 1 On the main config page, select 1
 2. Choose D to join a domain and type forbidden.local
