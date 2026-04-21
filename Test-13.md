@@ -2,7 +2,14 @@
 > Use Ansible to add a new Linux local user can be an SSH user or one with a password.
 
 ### Devices Used/Referenced: 
-* ...
+* DHCP 1
+  * [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1)
+* DHCP 2
+  * [dhcp02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
+* Util 1
+  * [util01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Util)
+* Management 2
+  * [mgmt02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
 
 # Test 13.1: 
 ## Verify user creation playbook runs successfully: 
