@@ -103,3 +103,9 @@
 <img width="416" height="365" alt="image" src="https://github.com/user-attachments/assets/cd05ffdb-1d39-4454-a048-557c8f373138" />
 
 ***
+# Creating an Ansible Playbook
+
+<img width="479" height="461" alt="image" src="https://github.com/user-attachments/assets/ce43c91c-f5d9-4368-9be6-a30dcb771d79" />
+
+<img width="550" height="628" alt="image" src="https://github.com/user-attachments/assets/b617d9d6-7822-496d-9b9f-d5ebf30d3406" />
+
