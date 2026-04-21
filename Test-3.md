@@ -22,19 +22,27 @@
   * Connectivity between Ansible and the other hosts on the system, meaning we can continue on to the next tests to run.
 
 ***
-_Picture of results from 3.1_
+<img width="417" height="316" alt="image" src="https://github.com/user-attachments/assets/d994220d-6308-4dfb-b215-46005b37f161" />
+
+***
+<img width="436" height="355" alt="image" src="https://github.com/user-attachments/assets/685795ee-540c-4d95-937e-28601827e1c0" />
+
 ***
 
 # Test 3.2: 
 ## This test will show interactive commands run via mgmt02-forbid running on other Linux systems on the network. 
 1. On mgmt02-forbid, run the following interactive commands:
-  * `ansible all -a "hostname" -i inventory.txt`
-  * `ansible all -a "whoami" -i inventory.txt`
-  * `ansible windows -m setup -i inventory.txt -u joe-deployer@forbidden.local --ask-pass`
+  * `ansible ubuntu -a "hostname" -i inventory.txt`
+  * `ansible ubuntu -a "whoami" -i inventory.txt`
+  * `ansible all -m setup -i inventory.txt -u joe-deployer@forbidden.local --ask-pass`
 
 ### A successful test will prove...
   * Interactive commands can be run using mgmt02-forbid on other Linux machines within the forbid domain.
 
 ***
-_Picture of results from 3.1_
+<img width="514" height="123" alt="image" src="https://github.com/user-attachments/assets/f6138d5e-9585-4f3d-ab1f-092a152d15d0" />
+
+***
+<img width="503" height="112" alt="image" src="https://github.com/user-attachments/assets/89789780-b5a2-4d5b-8f1a-69b2b7bd2999" />
+
 ***
