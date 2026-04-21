@@ -22,6 +22,7 @@ Provide a quick video proving:
 * All Team Members present on their GitHub repo portions referencing their features listed above
 
 ## Network Diagram
+<img width="974" height="563" alt="{E85BBAA4-9675-4BC3-A556-3BBCA097F1E1}" src="https://github.com/user-attachments/assets/19845d97-2101-4366-9350-1a0bebf89c19" />
 
 ## Devices Used/Modified
 * Firewall
