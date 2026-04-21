@@ -31,14 +31,14 @@
 
 # Test 5.1: 
 ## This test will show that all Windows systems are connected to forbid.local:
-1. On mgmt01-forbid, dc01-forbid, dc02-forbid, dfs01-forbid, dfs02-forbid, w01-forbid, and w02-forbid open Settings and navigate to **System Properties**.
-2. Under the domain section, check that each system says it belongs to the forbid.local domain. 
+1. On dc01-forbid, run the following command: 
+  * `Get-ADComputer -filter * -property * | select CanonicalName` 
 
 ### A successful test will show that...
   * All Windows systems are successfully joined to the forbid.local domain.
 
 ***
-<img width="587" height="170" alt="{9F183D50-8F6F-4A4E-80C0-5A5209F6BFA1}" src="https://github.com/user-attachments/assets/0def3b72-daca-4814-9b1d-4b4618b7ca68" />
+<img width="578" height="251" alt="image" src="https://github.com/user-attachments/assets/57ad066f-4ba6-43d1-abd6-828198d6e568" />
 
 ***
 
