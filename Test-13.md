@@ -7,13 +7,14 @@
 # Test 13.1: 
 ## Verify user creation playbook runs successfully: 
 1. On mgmt02-forbid, run the Ansible playbook that creates the Linux local user.
-  * `Playbook command`
+  * `ansible-playbook -i inventory.txt roles/three/wizard.yml`
 
 ### A successful test will show that...
   * The playbook completes successfully.
 
 ***
-_picture of a successful test_
+<img width="407" height="273" alt="image" src="https://github.com/user-attachments/assets/7c3cae70-4d59-4822-b4ed-431a8125ccc5" />
+
 ***
 
 # Test 13.2: 
@@ -25,7 +26,8 @@ _picture of a successful test_
   * The command returns valid UID/GID information for the new user.
 
 ***
-_picture of a successful test_
+<img width="432" height="54" alt="image" src="https://github.com/user-attachments/assets/60567ddf-74be-440d-a8dd-775efe5bf4a0" />
+
 ***
 
 # Test 13.3: 
