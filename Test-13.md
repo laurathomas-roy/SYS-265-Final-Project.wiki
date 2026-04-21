@@ -39,5 +39,6 @@
   * The new account can authenticate as intended.
 
 ***
-_picture of a successful test_
+<img width="268" height="89" alt="image" src="https://github.com/user-attachments/assets/ad3d5cee-b1b3-4a49-afe2-65c4313fcb95" />
+
 ***
