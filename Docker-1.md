@@ -92,3 +92,6 @@
 <img width="411" height="349" alt="image" src="https://github.com/user-attachments/assets/e94f2c25-b944-488a-9e67-90ef69adf25b" />
 
 ***
+
+<img width="378" height="21" alt="{02420F6A-D9F5-4866-9144-2762AE845318}" src="https://github.com/user-attachments/assets/b6aa0ae5-3727-499a-8f3b-dac46b2cefd6" />
+<img width="542" height="68" alt="{0F3B42F2-731D-4D0E-AD66-02211BCB5085}" src="https://github.com/user-attachments/assets/f9b7ca7e-1894-4844-a32e-4648c7d86ba3" />
