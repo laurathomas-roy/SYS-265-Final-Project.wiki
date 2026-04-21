@@ -26,7 +26,10 @@
    * w01-forbid will receive a valid IP address, subnet mask, gateway address, and DNS information while dhcp01-forbid is offline. 
 
 ***
-_Picture of results for 2.1_
+<img width="823" height="611" alt="image" src="https://github.com/user-attachments/assets/5c50ef19-31db-4221-97f2-98fb7a2c7ab6" />
+
+<img width="987" height="724" alt="image" src="https://github.com/user-attachments/assets/a22d7606-9536-4b86-9bea-18e40f7b1fb6" />
+
 ***
 
 # Test 2.2: 
@@ -42,7 +45,10 @@ _Picture of results for 2.1_
   * w01-forbid will receive a valid IP address, subnet mask, gateway address, and DNS information while dhcp02-forbid is offline. 
 
 ***
-_Picture of results for 2.2_
+<img width="818" height="597" alt="image" src="https://github.com/user-attachments/assets/fce71062-9097-4479-91a8-8ce6cb69f022" />
+
+<img width="989" height="726" alt="image" src="https://github.com/user-attachments/assets/75d87858-7f46-4017-ace4-60e3295603b3" />
+
 ***
 
 # Test 2.3: 
@@ -54,5 +60,8 @@ _Picture of results for 2.2_
   * w01-forbid has a working network connectivity and can resolve hostnames within the forbid domain. 
 
 ***
-_Picture of results for 2.3_
+<img width="883" height="260" alt="image" src="https://github.com/user-attachments/assets/8906008a-9ebd-45a1-8ec6-65ab4f66e55b" />
+
+<img width="886" height="259" alt="image" src="https://github.com/user-attachments/assets/7deadbf3-2606-41f8-8d9f-8d3b99051291" />
+
 ***
