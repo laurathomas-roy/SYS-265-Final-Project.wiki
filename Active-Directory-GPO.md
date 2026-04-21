@@ -167,31 +167,82 @@
   * `gpresult /r`
 2. If the group policy wallpaper showed up in the results, log off and log back in. You should now see the new wallpaper on all three devices. 
 
+
+
 # Profiles and shares on DFS
+## Creating the Namespace: 
+1. In **Server Manager**, navigate to **Manage** > **Add Roles and Features** to open the wizard: 
+  * Installation Type: Role-based
+  * Server Selection: dfs01
+  * Server Roles: File and Storage Services > File and ISCI Services > Check the **DFS Namespaces** and click **Add Features**. 
+  * Click through and **Install**. 
+1-5. The second Role didn't download for us so we installed Via PowerShell: 
+  * `GRAB THE POWERSHELL COMMAND`
+2. Go to Tools, open **DFS Management**, select and right-click **Namespaces**, and choose **New Namespace**. 
+3. In the Namespace Wizard, choose the following options: 
+  * Server: dfs01-forbid
+  * Name: dfs
+    * Click **Edit Settings**
+      * Make note of the root dir
+  * Namespace Type: Domain-based
+  * Click Create and Close
+4. Go to the properties of the Namespace, get the root dir, use Windows + R to open Windows Run and paste the dir. 
+
+***
+<img width="577" height="165" alt="image" src="https://github.com/user-attachments/assets/c76c7327-4efe-4e12-b04d-c7031d6b4053" />
+
+<img width="445" height="193" alt="image" src="https://github.com/user-attachments/assets/68f61807-55ea-470e-a480-f5f31014630e" />
+
+***
+
+
+
+## Link Folders to the Namespace: 
+1. Right-click on your newly created Namespace and click **New Folder**. 
+2. Name the new folder Cool Pics IG, click **Add**, and browse to Cool Pics IG folder in the share, then click **Ok**. 
+
+***
+<img width="390" height="229" alt="image" src="https://github.com/user-attachments/assets/c614a086-ca2c-40d4-95a4-ce1fa8e5190c" />
+
+***
+
+## Creating Mapped Drive
+
+***
+<img width="411" height="469" alt="image" src="https://github.com/user-attachments/assets/96cad180-c492-4923-aac9-04ba8aabc533" />
+
+***
+
+
 ## Creating the GPO: 
 1. In **Server Manager**, navigate to **Tools**, and select **Group Policy Management**.
 2. Right-click on the Forbidden OU, and select **Create a GPO in this domain, and Link it here...**.
 3. Name the new GPO DFS Share.
 
 ***
-_Picture of new GPO_
+<img width="239" height="141" alt="image" src="https://github.com/user-attachments/assets/76f69c34-3f1d-4295-aa4c-8df935dcff47" />
+
 ***
 
 ## Configuring the Policy: 
 1. Right-click on the DFS Share GPO and select **Edit**. 
 2. Navigate to **User Configuration** > **Policies** > **Windows Settings** > **Folder Redirection**, right-click **Documents** and select **Properties**. 
-3. Under the Target tab, select the following: 
-  * Setting: Select Basic - Redirect everyone’s folder to the same location.
-  * Target folder location: Choose Create a folder for each user under the root path.
-  * Root Path: Enter the DFS path: \\yourdomain.com\DFS\Users.
-4. Under the Setting tab, select the following:
+3. Under the **Target** tab, select the following: 
+  * Setting: Select **Basic - Redirect everyone’s folder to the same location**.
+  * Target folder location: Choose **Create a folder for each user under the root path**.
+  * Root Path: Enter the DFS path: **C:\Users\**.
+4. Under the **Setting** tab, select the following:
   * Uncheck "Grant the user exclusive rights" (optional, but helps with backup visibility).
   * Check "Move the contents of Documents to the new location" (This will migrate their current files to the DFS share).
   * Check "Leave the folder in the new location when policy is removed".
 5. Click **Ok** to apply settings. 
 
 ***
-PIc
+<img width="402" height="452" alt="image" src="https://github.com/user-attachments/assets/d89c6f52-4ef0-43cf-b998-b3620a73d75f" />
+
+***
+<img width="405" height="456" alt="image" src="https://github.com/user-attachments/assets/060415be-521f-472f-b848-d762a2375457" />
+
 ***
 
 ## Configure Roaming Profiles: 
