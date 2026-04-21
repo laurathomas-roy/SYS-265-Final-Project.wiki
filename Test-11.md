@@ -15,6 +15,8 @@
 ## Verify the playbook runs successfully:
 1. On mgmt02-forbid, run the Ansible playbook that installs the apt package.
 
+`ansible-playbook -i inventory.txt roles/three/wizard.yml`
+
 <img width="418" height="201" alt="image" src="https://github.com/user-attachments/assets/9255f3a7-b18a-48ec-9d91-d6d4002b6c37" />
 
 ### A successful test will show that...
@@ -25,8 +27,8 @@ Below shows that the playbook is run without errors (does not say changed due to
 
 <img width="269" height="188" alt="image" src="https://github.com/user-attachments/assets/0309b31a-7550-479c-aeca-32a3f01a9bd2" />
 
-Below shows the change on util01-forbid, as there is now a new user (wizard) in /etc/passwd:
+Below shows the change on util01-forbid, as curl (or nmap, in the case of the demo) is installed.
 
-<img width="502" height="61" alt="image" src="https://github.com/user-attachments/assets/7d889e59-f78d-4b7c-938f-3e9da4eedfc6" />
+<img width="629" height="132" alt="image" src="https://github.com/user-attachments/assets/a06e0eb3-5a24-4c91-81fd-65fdd81f4a25" />
 
 ***
