@@ -98,12 +98,9 @@ Commands used in order:
 * `newgrp docker`
 * `sudo usermod -aG docker joe`
 * `sudo vi docker-compose.yml`
-
+Enter the following configurations:
+<img width="438" height="196" alt="{77529D35-1D77-43C0-A253-BE98B0A8AE74}" src="https://github.com/user-attachments/assets/c7e9f60a-15b2-416a-bb8e-e687bac4b4af" />
 * `docker compose up -d`
 
-
-
-<img width="378" height="21" alt="{02420F6A-D9F5-4866-9144-2762AE845318}" src="https://github.com/user-attachments/assets/b6aa0ae5-3727-499a-8f3b-dac46b2cefd6" />
-<img width="542" height="68" alt="{0F3B42F2-731D-4D0E-AD66-02211BCB5085}" src="https://github.com/user-attachments/assets/f9b7ca7e-1894-4844-a32e-4648c7d86ba3" />
-<img width="1283" height="85" alt="{7D2899EC-FB15-4636-9F94-B1FA7E35D786}" src="https://github.com/user-attachments/assets/087ce9dc-dc26-49ed-9cdf-22503149154f" />
-<img width="1024" height="267" alt="{020E3197-CD0C-4238-A745-7DCA3B336E0D}" src="https://github.com/user-attachments/assets/6e5f8a78-a821-446e-8319-217e313e982c" />
+Go to a web browser and enter the following URL
+* `http://172.16.1.5:3000`
