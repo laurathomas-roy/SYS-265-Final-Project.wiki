@@ -20,6 +20,14 @@
   * [w02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Workstation-2)
 * Management 2 
   * [mgmt02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Management-2)
+* Util 1
+  * [util01-forbid](url)
+* Dynamic Host Configuration Protocol 1
+  * [dhcp01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-1)
+* Dynamic Host Configuration Protocol 2
+  * [dhcp02-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Dynamic-Host-Configuration-Protocol-2)
+* Docker 1
+  * [docker01-forbid](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Docker-1)
 
 # Test 5.1: 
 ## This test will show that all Windows systems are connected to forbid.local:
@@ -35,7 +43,7 @@
 ***
 
 # Test 5.2: 
-## This test will show that at least one of our Linux systems (mgmt02-forbid) has been joined to the forbid.local domain:
+## This test will show that at least one of our Linux systems has been joined to the forbid.local domain:
 1. Open your mgmt02 machine and run the following command: 
   * `realm list`
 
@@ -43,5 +51,18 @@
   * mgmt02-forbid has been successfully joined to the forbid.local domain as seen through the realm list command. 
 
 ***
-_Picture of successful test_
+<img width="323" height="127" alt="image" src="https://github.com/user-attachments/assets/2bff5c4c-43da-4f39-8d9b-16b0e5066c02" />
+
+***
+<img width="226" height="118" alt="image" src="https://github.com/user-attachments/assets/222df01b-4f72-43e9-a05c-db5dcab4e42d" />
+
+***
+<img width="224" height="122" alt="image" src="https://github.com/user-attachments/assets/7396fdb0-8e70-4772-b112-0e814a9fbf26" />
+
+***
+<img width="219" height="114" alt="image" src="https://github.com/user-attachments/assets/b5821f07-1b34-4119-af0d-54480aecc731" />
+
+***
+<img width="242" height="115" alt="image" src="https://github.com/user-attachments/assets/b4a6151b-649f-422d-8972-46fbe2f5f428" />
+
 ***
