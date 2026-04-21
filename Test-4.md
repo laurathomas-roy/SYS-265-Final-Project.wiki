@@ -18,7 +18,8 @@
   * The playbook was successfully run without errors.
 
 ***
-_Picture of a successful test_
+<img width="619" height="186" alt="image" src="https://github.com/user-attachments/assets/20087057-80a8-4ec6-889e-7d8e7d2c39de" />
+
 ***
 
 # Test 4.2: 
