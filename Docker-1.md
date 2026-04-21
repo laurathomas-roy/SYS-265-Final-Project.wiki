@@ -100,7 +100,10 @@ Commands used in order:
 * `sudo vi docker-compose.yml`
 Enter the following configurations:
 <img width="438" height="196" alt="{77529D35-1D77-43C0-A253-BE98B0A8AE74}" src="https://github.com/user-attachments/assets/c7e9f60a-15b2-416a-bb8e-e687bac4b4af" />
+
 * `docker compose up -d`
 
 Go to a web browser and enter the following URL
 * `http://172.16.1.5:3000`
+
+<img width="1026" height="705" alt="{27DB9B03-50F0-4398-932E-A5DF834B507A}" src="https://github.com/user-attachments/assets/2ede2043-a456-4721-946f-0214d52aa5c6" />
