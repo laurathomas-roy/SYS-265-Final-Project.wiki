@@ -29,6 +29,6 @@ Below shows that the playbook is run without errors (does not say changed due to
 
 Below shows the change on util01-forbid, as tree (or htop, in the case of the demo) is installed.
 
-<img width="629" height="132" alt="image" src="https://github.com/user-attachments/assets/a06e0eb3-5a24-4c91-81fd-65fdd81f4a25" />
+<img width="477" height="162" alt="image" src="https://github.com/user-attachments/assets/e2ad324e-02f6-475e-a778-c524639aacff" />
 
 ***
