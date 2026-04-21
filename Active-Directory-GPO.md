@@ -117,26 +117,63 @@
 
 
 # GPO wallpaper
+## Creating the File Share: 
+1. In **Server Manager**, navigate to **File and Storage Services** > **Shares**, then right-clicked **New Share**.
+2. In the Wizard, choose **smb share quick**. 
+3. Pick dc01-forbid as your server.
+4. Name the share **wallpaper_gpo**.
+5. Leave the rest as defaults and create the new share. 
+
+***
+<img width="414" height="242" alt="image" src="https://github.com/user-attachments/assets/cd2e8633-25b0-4c57-aba5-33e9f094a7db" />
+
+***
+
+## Save Image to New Share: 
+1. Download your corporate image to your computer. 
+2. Copy the image in File Explorer. 
+3. Go to your Share and paste it. 
+
+***
+<img width="348" height="274" alt="image" src="https://github.com/user-attachments/assets/6c1dcdcc-b90b-45e8-940b-e343f8d1b72b" />
+
+***
+
 ## Creating the Policy: 
 1. In **Server Manager**, navigate to **Tools**, and select **Group Policy Management**.
 2. Right-click on the Forbidden OU and select **Create a GPO in this domain, and Link it here**.
 3. Name the GPO Wallpaper Policy. 
 
 ***
-_Picture of wallpaper policy GPO_
+<img width="304" height="146" alt="image" src="https://github.com/user-attachments/assets/34245b20-063e-4efd-8ab0-01b01de75cdb" />
+
 ***
 
 ## Configuring the Policy: 
 1. Right-click on **Wallpaper Policy**, select **Edit**, and navigate to **User Configuration** > **Administrative Templates** > **Desktop** > **Desktop**.
-2. Double-click on **Desktop Wallpaper**, set it to **Enabled**, and then specify the path to the wallpaper image. 
+2. Double-click on **Desktop Wallpaper**, set it to **Enabled**, set the Wallpaper Style to **Fill**, and then specify the path to the wallpaper image. 
 
 ***
-_Picture of the config_
+<img width="362" height="341" alt="image" src="https://github.com/user-attachments/assets/9ae7090b-3d58-4d13-8355-74ad096b37c4" />
+
 ***
+
+## Loopback Policy: 
+1. Right-click on the wallpaper GPO to open **GPO Management Editor**. 
+2. Navigate to **Computer Configuration** > **Policies** > **Administrative Templates** > **System** > **Group Policy** and double-click **Configure user Group Policy Loopback Processing Mode**
+3. Set it to **Enabled**, and switch the mode to **Merge**. 
+
+***
+<img width="325" height="252" alt="image" src="https://github.com/user-attachments/assets/7aa97dcd-f812-439f-9e3e-29c59bf6b58f" />
+
+***
+
 
 ## Applying the Policy: 
-1. Right-click on the Forbidden OU, select **Link an Existing GPO**, and then select Wallpaper Policy. 
-
+1. On mgmt01-forbid, w01-forbid, and w02-forbid, update group policy and check that it worked by running the following commands: 
+  * `gpupdate /force`
+  * `gpresult /r`
+2. If the group policy wallpaper showed up in the results, log off and log back in. You should now see the new wallpaper on all three devices. 
 
 
 
