@@ -108,14 +108,6 @@
 
 ***
 
-## Troubleshooting: 
-
-***
-<img width="853" height="529" alt="image" src="https://github.com/user-attachments/assets/b9f63fd3-1d09-46e3-91ed-32315d45ceb6" />
-
-***
-
-
 # GPO wallpaper
 ## Creating the File Share: 
 1. In **Server Manager**, navigate to **File and Storage Services** > **Shares**, then right-clicked **New Share**.
@@ -175,8 +167,62 @@
   * `gpresult /r`
 2. If the group policy wallpaper showed up in the results, log off and log back in. You should now see the new wallpaper on all three devices. 
 
+# Profiles and shares on DFS
+## Creating the GPO: 
+1. In **Server Manager**, navigate to **Tools**, and select **Group Policy Management**.
+2. Right-click on the Forbidden OU, and select **Create a GPO in this domain, and Link it here...**.
+3. Name the new GPO DFS Share.
 
+***
+_Picture of new GPO_
+***
 
+## Configuring the Policy: 
+1. Right-click on the DFS Share GPO and select **Edit**. 
+2. Navigate to **User Configuration** > **Policies** > **Windows Settings** > **Folder Redirection**, right-click **Documents** and select **Properties**. 
+3. Under the Target tab, select the following: 
+  * Setting: Select Basic - Redirect everyone’s folder to the same location.
+  * Target folder location: Choose Create a folder for each user under the root path.
+  * Root Path: Enter the DFS path: \\yourdomain.com\DFS\Users.
+4. Under the Setting tab, select the following:
+  * Uncheck "Grant the user exclusive rights" (optional, but helps with backup visibility).
+  * Check "Move the contents of Documents to the new location" (This will migrate their current files to the DFS share).
+  * Check "Leave the folder in the new location when policy is removed".
+5. Click **Ok** to apply settings. 
+
+***
+PIc
+***
+
+## Configure Roaming Profiles: 
+1. In GPO Editor, navigate to **Computer Configuration** > **Policies** > **Administrative Templates** > **System** > **User Profiles**
+2. Double-click **Set roaming profile path for all users logging onto this computer**.
+  * Set it to Enabled.
+  * Enter the DFS path: \\forbidden.com\DFS\Profiles\%joe.eastman-adm% 
+
+***
+PIc
+***
+
+## Apply the GPO to Specific Users: 
+1. Select the GPO in Group Policy Management
+2. Under **Security Filtering**, remove **Authenticated Users** and add the group dfs_users. 
+
+***
+PIc
+***
+
+## Apply the GPO:
+1. Run the following commands on w01-forbid and w02-forbid.
+  * `gpupdate /force`
+  * `gpresult /r`
+
+2. Log in with a user in the dfs_users group.
+3. Verify that documents are saved in the DFS share by right-clicking the **Document** folder, going to **Properties**, and checking the **Location** tab
+
+***
+PIc
+***
 
 # Sources: 
   * Wallpaper GPO
