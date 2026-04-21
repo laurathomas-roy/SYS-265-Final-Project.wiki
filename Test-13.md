@@ -9,6 +9,8 @@
 1. On mgmt02-forbid, run the Ansible playbook that creates the Linux local user.
   * `ansible-playbook -i inventory.txt roles/three/wizard.yml`
 
+<img width="520" height="271" alt="image" src="https://github.com/user-attachments/assets/d8cef98a-ad48-4931-8808-38db5db3b35d" />
+
 ### A successful test will show that...
   * The playbook completes successfully.
 
