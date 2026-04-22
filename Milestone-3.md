@@ -16,7 +16,7 @@ Provide a quick video proving:
 * DFS based profiles
 * Ansible Services
 * Ansible Users
-* [Active Directory GPO](url)
+* [Active Directory GPO](https://github.com/laurathomas-roy/SYS-265-Final-Project/wiki/Active-Directory-GPO)
 * Final Documentation Complete
 * Reference Updated Network Diagram, different from Milestone 02
 * All Team Members present on their GitHub repo portions referencing their features listed above
