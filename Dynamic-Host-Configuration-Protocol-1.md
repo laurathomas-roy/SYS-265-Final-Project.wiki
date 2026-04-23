@@ -135,6 +135,6 @@ sudo systemctl status isc-dhcp-server
 
 ***
 
-https://linuxvox.com/blog/dhcp-server-for-ubuntu/
-https://www.baeldung.com/linux/multiple-dhcp-servers-network
+https://linuxvox.com/blog/dhcp-server-for-ubuntu/<br>
+https://www.baeldung.com/linux/multiple-dhcp-servers-network<br>
 https://kb.isc.org/docs/aa-00502
