@@ -104,14 +104,29 @@
 
 ***
 # Creating an Ansible Playbook
+The first two Ansible Playbook tasks are to install apt and snap packages:
 
 <img width="479" height="461" alt="image" src="https://github.com/user-attachments/assets/ce43c91c-f5d9-4368-9be6-a30dcb771d79" />
 
+***
+Next, the configuration for adding a domain user on Windows devices:
+
 <img width="551" height="610" alt="image" src="https://github.com/user-attachments/assets/37b0cba6-1fca-4971-93ee-c1f7637e57f7" />
+
+***
+Making a new local user on Linux followed a few extra steps.
+
+1. Install `whois`, so the `mkpasswd` command can be utilized.
 
 <img width="550" height="96" alt="image" src="https://github.com/user-attachments/assets/4c60102f-6d8d-4bdd-8e0f-5c8b0a584d36" />
 
+***
+2. Use `mkpasswd` to create a new password (the one to be used for the Linux local user) with SHA-512 specified.
+
 <img width="699" height="69" alt="image" src="https://github.com/user-attachments/assets/8e99e683-f31e-482f-b96b-b0e6532b2912" />
+
+***
+3. Place the hashed password into the configuration file (and write the configuration file as such) so /etc/passwd can register the password correctly.
 
 <img width="520" height="271" alt="image" src="https://github.com/user-attachments/assets/beab9315-a475-4296-a4bb-678d8a00ed90" />
 
