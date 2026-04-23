@@ -127,22 +127,26 @@
 
 
 ### 7. Adding a playbook  
-* Create the requirements.yml
-  - roles: 
-    - name: geerlingguy.package
-      src: geerlingguy.package
-
-* Install the package (From geerlinguy!)
-  * ansible-galaxy install -r requirements.yml
 * Create the playbook fun.yml in the roles directory
   * cd ansible/roles
   * sudo vi fun.yml
 * Add the following content to your playbook
 
 ***
-Picture of fun.yml
-***
+<img width="330" height="226" alt="image" src="https://github.com/user-attachments/assets/4f8eecef-79b4-46bb-8afd-286b2029b9fc" />
 
+***
 * Run the playbook
   * ansible-playbook -i inventory.ini fun.yml
 * Once installed, try these commands for a successful install
+
+<img width="465" height="143" alt="image" src="https://github.com/user-attachments/assets/e87babe4-72c6-44f2-ac49-580f149f9734" />
+
+***
+<img width="384" height="110" alt="image" src="https://github.com/user-attachments/assets/2f7cec3f-634b-4a9b-b13d-49727ea27291" />
+
+***
+`cmatrix`
+
+<img width="910" height="513" alt="image" src="https://github.com/user-attachments/assets/6227ff2e-735d-469a-927d-3b0397f06410" />
+
