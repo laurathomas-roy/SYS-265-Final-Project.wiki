@@ -32,8 +32,8 @@
 
 # Changing Hostname
 1. Run hostnamectl command
-  - `sudo hostnamectl set-hostname util01-forbid`
-2. Navigate to the hostname config file (`/etc/hostname`) and change ubuntu to **util01-forbid**
+  - `sudo hostnamectl set-hostname docker-forbid`
+2. Navigate to the hostname config file (`/etc/hostname`) and change ubuntu to **docker-forbid**
 
 ***
 <img width="187" height="52" alt="image" src="https://github.com/user-attachments/assets/60459561-d034-47a7-afea-3975fdc15f15" />
@@ -92,18 +92,23 @@
 <img width="411" height="349" alt="image" src="https://github.com/user-attachments/assets/e94f2c25-b944-488a-9e67-90ef69adf25b" />
 
 ***
+# Docker Installation
+
 Commands used in order:
 * `curl -fsSL https://get.docker.com | sudo sh`
 * `mkdir -p ~/homepage/config && cd ~/homepage`
 * `newgrp docker`
 * `sudo usermod -aG docker joe`
 * `sudo vi docker-compose.yml`
+
 Enter the following configurations:
+
 <img width="438" height="196" alt="{77529D35-1D77-43C0-A253-BE98B0A8AE74}" src="https://github.com/user-attachments/assets/c7e9f60a-15b2-416a-bb8e-e687bac4b4af" />
 
 * `docker compose up -d`
 
-Go to a web browser and enter the following URL
+Go to a web browser and enter the following URL:
+
 * `http://172.16.1.5:3000`
 
 <img width="1026" height="705" alt="{27DB9B03-50F0-4398-932E-A5DF834B507A}" src="https://github.com/user-attachments/assets/2ede2043-a456-4721-946f-0214d52aa5c6" />
