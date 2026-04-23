@@ -19,7 +19,11 @@
   *  The correct GPO is listed and applied on both workstations.
 
 ***
-_picture of a successful test_
+<img width="319" height="237" alt="image" src="https://github.com/user-attachments/assets/95e8e286-7a97-4d1f-9ca1-a9b14d15bf38" />
+
+***
+<img width="278" height="212" alt="image" src="https://github.com/user-attachments/assets/9954b999-3259-468b-93c5-1953d8163d0a" />
+
 ***
 
 # Test 10.2: 
