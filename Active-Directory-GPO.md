@@ -252,7 +252,8 @@
   * Enter the DFS path: \\forbidden.com\DFS\Profiles\%joe.eastman-adm% 
 
 ***
-PIc
+<img width="329" height="275" alt="image" src="https://github.com/user-attachments/assets/acab7cf2-58f9-49ba-aba0-b4e3e08b51d0" />
+
 ***
 
 ## Apply the GPO to Specific Users: 
