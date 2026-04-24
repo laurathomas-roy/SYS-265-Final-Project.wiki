@@ -45,5 +45,6 @@ _picture of a successful test_
   * w02-forbid can open a remote desktop session to w01-forbid.
 
 ***
-_picture of a successful test_
+<img width="1471" height="691" alt="image" src="https://github.com/user-attachments/assets/5b7e4beb-9c22-4428-aef7-b73852c1b025" />
+
 ***
